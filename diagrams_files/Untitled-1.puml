@@ -2,14 +2,13 @@
 ' DIAGRAMME 1 : VUE GLOBALE
 '=====================================================
 @startuml Usecase_Global
-
 left to right direction
 
 actor "Utilisateur opérationnel" as Op
 actor "Utilisateur interne" as Admin
 actor "Utilisateur analytique" as Analyst
 
-rectangle "Système de prédiction des attentes\n en rade des navires" {
+rectangle "Système de prédiction du temps d'attente\n des navires en rade " {
     usecase "Utiliser le système" as UC0
 }
 
@@ -19,7 +18,7 @@ Analyst --- UC0
 
 @enduml
 
-@enduml
+
 
 
 '=====================================================
@@ -32,40 +31,25 @@ left to right direction
 actor "Agent maritime" as Agmar
 actor "Décideur opérationnel" as Decideur
 actor "Data Analyst" as Analyst
-actor "Administrateur" as Admin
 
 rectangle "Gestion opérationnelle" {
-
-    usecase "Compléter informations\nmanquantes ou obsolètes" as UC2
-    usecase "Actualiser fichier programmation\net générer prédiction" as UC5
+    usecase "Gérer la demande de prédiction" as UC5
     usecase "Consulter prédiction" as UC6
-    usecase "Consulter Dashboard" as UC7
     usecase "Exporter prédiction" as UC4
-    usecase "Exporter Dashboard" as UC8
     usecase "S'authentifier" as UC3
-    usecase "Gérer paramètre alerte" as UC9
-    UC4 .> UC5 : <<extend>>
-    UC8 .> UC7 : <<extend>>
 
-    UC2 .> UC3 : <<include>>
+    UC4 .> UC5 : <<extend>>
     UC5 .> UC3 : <<include>>
     UC6 .> UC3 : <<include>>
-    UC7 .> UC3 : <<include>>
 }
 
-Agmar --- UC2
 Agmar --- UC6
 
 Decideur --- UC6
-Decideur --- UC7
-Decideur --- UC9
 
-
-Analyst -- UC7
 Analyst -- UC5
 Analyst -- UC6
 
-Admin --- UC9
 @enduml
 
 
@@ -73,7 +57,7 @@ Admin --- UC9
 ' DIAGRAMME 3 : ADMINISTRATION
 '=====================================================
 @startuml Usecase_Administration
-
+skinparam linetype ortho
 left to right direction
 
 actor "Administrateur" as Admin
@@ -99,7 +83,7 @@ Auditeur --- UC12
 ' DIAGRAMME 4 : ANALYSE IA
 '=====================================================
 @startuml Usecase_IA
-
+skinparam linetype ortho
 left to right direction
 
 actor "Data Analyst" as Analyst
@@ -108,17 +92,14 @@ actor "Décideur opérationnel" as Decideur
 rectangle "Analyse et IA" {
 
     usecase "Suivre performance modèle" as UC9
-    usecase "Configurer Dashboard" as UC10
     usecase "Réentraîner le modèle" as UC11
     usecase "S'authentifier" as UC3
 
     UC9 .> UC3 : <<include>>
-    UC10 .> UC3 : <<include>>
     UC11 .> UC3 : <<include>>
 }
 
 Analyst --- UC9
-Analyst --- UC10
 Analyst --- UC11
 
 Decideur --- UC9
