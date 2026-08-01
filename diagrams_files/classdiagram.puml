@@ -1,0 +1,110 @@
+@startuml ClassDiagram
+    skinparam linetype ortho
+    skinparam classAttributeIconSize 0
+    enum TypeRole {
+        ADMINISTRATEUR
+        AUDITEUR
+        DECIDEUR
+        AGENT_MARITIME
+        DATA_ANALYST
+
+    }
+
+    class Role {
+        -id : Integer
+        -nom: TypeRole
+    }
+
+    class Utilisateur {
+        -id : Integer
+        -nom : String 
+        -prenom: String
+        -emailpro: String
+        -password : String
+        -login : String
+        -role : TypeUtilisateur
+        + reinitialiserrMotdepasse(): Boolean
+    }
+
+    class Resultat_Prediction {
+        -id : Integer
+        -temps_moyen_attente_rade : Float
+        -nombre_escales_analysés : Integer
+    }
+
+    class Correspondance {
+        - id : Integer
+        - colonne_brute : String 
+        - colonne_cible : String 
+    }
+
+    enum TypeStatutEscale {
+        ANNONCE
+        CONFIRMEE
+        EN_COURS
+        CLOTUREE
+    }
+
+    class Escale {
+        -id : Integer
+        -numero_escale : String
+        -type_cargaison: String
+        -poste_a_quai_prevu : String
+        -date_arrivee_rade : DateTime 
+        -temps_attente_reel : Float
+        -volume_marchandise : Float    
+    }
+
+    class Agence {
+        -id : Integer
+        -designation : String
+    }
+
+    class Navire {
+        -id : Integer
+        -numero_IMO: String
+        -nom_navire : String
+        -type_navire : String
+        -nationalite_pavillon : String
+    }
+    
+    enum TypeAction {
+        TELEVERSER_FICHIER
+        CORRECTION_DONNEE
+        CONSULTER_MODELE
+        CONSULTER_PREDICTIONS
+        ACCEDER_PAGE_ACCUEIL
+        CONNEXION
+        DECONNEXION
+
+    } 
+
+    class Historique {
+        -id : Integer
+        -action : TypeAction
+        -description  : String
+        -created_at : String 
+    }
+
+    class Prediction {
+        -id: Integer
+        -valeur_predite: Float
+    }
+
+
+    ' les enumerations
+    Utilisateur "*" -- "1..*" Role : " utiliser"
+    Role "*" --> "1" TypeRole : "contenir"
+    (Utilisateur,Role) .. Details 
+    Historique "  1..*  "  -->  " 1 " TypeAction : "renvoyer à"
+    TypeStatutEscale "1" <-- "*" Escale  : "contenir"
+
+    Utilisateur "1" -- "*" Resultat_Prediction : " Consulter" 
+    Resultat_Prediction "1..*"  --  "1" Correspondance : "avoir_un_lien" 
+    Escale "0..* " -- "1 " Navire : "  faire référence"
+    Agence "1" -- "*" Escale : "intervenir"
+    Utilisateur "1" - "*" Historique : "  faire l'objet  "
+    Resultat_Prediction "1" *-- "1..*" Prediction : "être composé"
+    Escale "1" -- "*" Prediction : "être soumis"
+    Utilisateur "*" --o "1" Agence : "faire partit"
+@enduml 

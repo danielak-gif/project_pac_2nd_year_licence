@@ -1,0 +1,115 @@
+<svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hullGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b3a5c"/>
+      <stop offset="100%" stop-color="#08192b"/>
+    </linearGradient>
+    <linearGradient id="deckGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2d5c86"/>
+      <stop offset="100%" stop-color="#1b3a5c"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#48cae4"/>
+      <stop offset="100%" stop-color="#0077b6"/>
+    </linearGradient>
+    <linearGradient id="funnelGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a2540"/>
+      <stop offset="100%" stop-color="#1b3a5c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ================= COQUE DU NAVIRE ================= -->
+  <path d="M120,300
+           L120,340
+           Q120,365 145,368
+           L680,368
+           Q715,368 730,345
+           L770,300
+           Z"
+        fill="url(#hullGrad)" stroke="#08192b" stroke-width="2"/>
+
+  <!-- ligne de flottaison -->
+  <path d="M118,300 L772,300" stroke="#48cae4" stroke-width="3" opacity="0.7"/>
+
+  <!-- pont / bastingage -->
+  <rect x="120" y="278" width="650" height="24" rx="3" fill="url(#deckGrad)"/>
+
+  <!-- ================= SUPERSTRUCTURE (chateau arriere) ================= -->
+  <rect x="580" y="185" width="130" height="95" rx="4" fill="url(#hullGrad)" stroke="#08192b" stroke-width="1.5"/>
+  <rect x="595" y="200" width="24" height="20" rx="2" fill="#48cae4" opacity="0.85"/>
+  <rect x="630" y="200" width="24" height="20" rx="2" fill="#48cae4" opacity="0.85"/>
+  <rect x="665" y="200" width="24" height="20" rx="2" fill="#48cae4" opacity="0.85"/>
+  <rect x="595" y="232" width="24" height="20" rx="2" fill="#48cae4" opacity="0.6"/>
+  <rect x="630" y="232" width="24" height="20" rx="2" fill="#48cae4" opacity="0.6"/>
+  <rect x="665" y="232" width="24" height="20" rx="2" fill="#48cae4" opacity="0.6"/>
+  <rect x="590" y="175" width="140" height="12" rx="2" fill="#0a2540"/>
+
+  <!-- passerelle avant du chateau -->
+  <rect x="580" y="270" width="130" height="10" fill="#0a2540"/>
+
+  <!-- cheminee -->
+  <rect x="650" y="140" width="34" height="46" rx="4" fill="url(#funnelGrad)"/>
+  <rect x="650" y="150" width="34" height="10" fill="#00b4d8"/>
+
+  <!-- mat radar -->
+  <line x1="645" y1="175" x2="645" y2="120" stroke="#0a2540" stroke-width="4"/>
+  <line x1="625" y1="130" x2="665" y2="130" stroke="#0a2540" stroke-width="4"/>
+  <circle cx="645" cy="120" r="5" fill="#0a2540"/>
+
+  <!-- petit fanion -->
+  <path d="M645,120 L645,100 L668,108 L645,116 Z" fill="#00b4d8"/>
+
+  <!-- ================= CONTENEURS SUR LE PONT ================= -->
+  <g>
+    <rect x="165" y="238" width="60" height="40" fill="#e07a3f"/>
+    <rect x="165" y="238" width="60" height="40" fill="none" stroke="#08192b" stroke-width="1.5"/>
+    <line x1="165" y1="258" x2="225" y2="258" stroke="#08192b" stroke-width="1"/>
+
+    <rect x="230" y="238" width="60" height="40" fill="#2a9d8f"/>
+    <rect x="230" y="238" width="60" height="40" fill="none" stroke="#08192b" stroke-width="1.5"/>
+    <line x1="230" y1="258" x2="290" y2="258" stroke="#08192b" stroke-width="1"/>
+
+    <rect x="197" y="198" width="60" height="40" fill="#f2b134"/>
+    <rect x="197" y="198" width="60" height="40" fill="none" stroke="#08192b" stroke-width="1.5"/>
+    <line x1="197" y1="218" x2="257" y2="218" stroke="#08192b" stroke-width="1"/>
+
+    <rect x="300" y="238" width="60" height="40" fill="#48cae4"/>
+    <rect x="300" y="238" width="60" height="40" fill="none" stroke="#08192b" stroke-width="1.5"/>
+    <line x1="300" y1="258" x2="360" y2="258" stroke="#08192b" stroke-width="1"/>
+
+    <rect x="365" y="238" width="60" height="40" fill="#e07a3f"/>
+    <rect x="365" y="238" width="60" height="40" fill="none" stroke="#08192b" stroke-width="1.5"/>
+    <line x1="365" y1="258" x2="425" y2="258" stroke="#08192b" stroke-width="1"/>
+
+    <rect x="332" y="198" width="60" height="40" fill="#2a9d8f"/>
+    <rect x="332" y="198" width="60" height="40" fill="none" stroke="#08192b" stroke-width="1.5"/>
+    <line x1="332" y1="218" x2="392" y2="218" stroke="#08192b" stroke-width="1"/>
+
+    <rect x="430" y="238" width="60" height="40" fill="#f2b134"/>
+    <rect x="430" y="238" width="60" height="40" fill="none" stroke="#08192b" stroke-width="1.5"/>
+    <line x1="430" y1="258" x2="490" y2="258" stroke="#08192b" stroke-width="1"/>
+  </g>
+
+  <!-- ================= ANCRE MOUILLEE (bateau en rade) ================= -->
+  <line x1="145" y1="330" x2="145" y2="430" stroke="#8d99ae" stroke-width="4" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <g transform="translate(145,440)">
+    <path d="M0,-10 L0,18" stroke="#5c6773" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="0" cy="-14" r="6" fill="none" stroke="#5c6773" stroke-width="4"/>
+    <path d="M-16,18 Q0,34 16,18" stroke="#5c6773" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M-16,18 L-22,6" stroke="#5c6773" stroke-width="4" stroke-linecap="round"/>
+    <path d="M16,18 L22,6" stroke="#5c6773" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- ================= MOUETTES ================= -->
+  <path d="M120,90 q10,-12 20,0 q10,-12 20,0" fill="none" stroke="#1b3a5c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M700,60 q8,-10 16,0 q8,-10 16,0" fill="none" stroke="#1b3a5c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M760,100 q8,-10 16,0 q8,-10 16,0" fill="none" stroke="#1b3a5c" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- ================= EAU / VAGUES (large, sans quai) ================= -->
+  <path d="M0,380 Q40,368 80,380 T160,380 T240,380 T320,380 T400,380 T480,380 T560,380 T640,380 T720,380 T800,380 T900,380"
+        fill="none" stroke="url(#waterGrad)" stroke-width="5" opacity="0.85"/>
+  <path d="M0,405 Q40,393 80,405 T160,405 T240,405 T320,405 T400,405 T480,405 T560,405 T640,405 T720,405 T800,405 T900,405"
+        fill="none" stroke="url(#waterGrad)" stroke-width="4" opacity="0.55"/>
+  <path d="M0,428 Q40,418 80,428 T160,428 T240,428 T320,428 T400,428 T480,428 T560,428 T640,428 T720,428 T800,428 T900,428"
+        fill="none" stroke="url(#waterGrad)" stroke-width="3" opacity="0.35"/>
+</svg>

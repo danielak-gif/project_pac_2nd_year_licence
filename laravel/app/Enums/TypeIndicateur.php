@@ -1,0 +1,13 @@
+<?php 
+
+namespace App\Enums;
+
+enum TypeIndicateur : string 
+{
+    case STATUT_GLOBAL = 'STATUT_GLOBAL';
+    case SUIVI_DES_ECARTS = 'SUIVI_DES_ECARTS';
+    case COMPARAISON_AU_FIL_DU_TEMPS = 'COMPARAISON_AU_FIL_DU_TEMPS';
+    case JAUGE_DE_PERFORMANCE = 'JAUGE_DE_PERFORMANCE';
+    case TOP_DES_GROSSES_ANOMALIES = 'TOP_DES_GROSSES_ANOMALIES';
+
+}

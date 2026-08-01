@@ -1,0 +1,230 @@
+/*  ========================================
+
+    PSEUDO-CLASSE ROOT (global properties)
+    
+    ======================================== */
+
+:root {
+    /* Our styles of text */
+    /* desktop's styles */
+    --header-desktop: bold 72px/1.4 'Montserrat', sans-serif;
+    --title1-desktop: bold 24px/1.4 'Montserrat', sans-serif;
+    --title2-desktop: normal 20px/1.6 'Inter', sans-serif;
+    --body-highlighted-desktop: bolder 20px/1.6 'Inter', sans-serif;
+    --body-desktop: normal 20px/1.6 'Inter', sans-serif;
+    
+    /* mobile's styles */
+    --header-mobile: bold 40px/1.4 'Montserrat', sans-serif;
+    --title1-mobile: bold 20px/1.4 'Montserrat', sans-serif;
+    --title2-mobile: normal 20px/1.6 'Inter', sans-serif;
+    --body-highlighted-mobile: bolder 16px/1.6 'Inter', sans-serif;
+    --body-mobile: normal 16px/1.6 'Inter', sans-serif;
+
+    /*  ==========================
+
+        OUR COLORS STYLE    
+
+        =============================*/
+    
+    --greyish-blue: #102A43;
+    --greyish-blue20percent: #102A4333;
+    --ocean-blue: #0B3C5D33;
+    --emerald-green: #00875A;
+    --emerald-green20percent: #00875A33;
+    --pure-white: #FFFFFF;
+    --off-white: #F8FAfC;
+    --bluish-grey: #E2E8F0;
+    --pastel-grey: #ECEFF1;
+    --anthracite-grey: #334155;
+    --calm-blue20percent: #00A8E833;
+    --bright-blue: #328CC1;
+    --red-highlight: #a71717;
+    --vibrant-yellow: #F9A825;
+    --vibrant-yellow20percent: #F9A82533;
+    --muted-yellow: #D9B310;
+    --platinum: #D9D9D9;
+    --platinum20percent: #D9D9D933;
+    
+    /* composed colors */
+    --deep-ocean: linear-gradient(
+        to bottom, 
+        #0A2540 0%, 
+        #0B3C51 25%, 
+        #00D4B2 50%, 
+        #0B3C51 75%, 
+        #0A2540 100%
+    );
+
+    --blue-gray50 : #F0F4F8;
+    --blue-gray100 : #D9E2EC;
+    --blue-gray200 : #BCCCDC;
+    --blue-gray300 : #9FB3C8;
+    --blue-gray400 : #829AB1;
+    --blue-gray500 : #627D98;
+    --blue-gray600 : #486581;
+    --blue-gray700 : #334E68;
+    --blue-gray800 : #243B53;
+    --blue-gray900 : #102A43;
+
+    --deep-sea: linear-gradient(to bottom, #1B7A9E 28%, #0A2E4D 93%);
+}
+
+
+/*  =======================
+
+    CLASSES FOR FONT SIZES (Responsive mobile-first)
+
+    =======================*/
+
+/* Styles par défaut (Mobile) */
+.header-desktop, .header-mobile {
+    font: var(--header-mobile);
+}
+
+.title1-desktop, .title1-mobile {
+    font: var(--title1-mobile);
+}
+
+.title2-desktop, .title2-mobile {
+    font: var(--title2-mobile);
+}
+
+.body-highlighted-desktop, .body-highlighted-mobile {
+    font: var(--body-highlighted-mobile);
+}
+
+.body-desktop, .body-mobile {
+    font: var(--body-mobile);
+}
+
+/* Bascule automatique sur Desktop (min 768px) */
+@media (min-width: 768px) {
+    .header-desktop {
+        font: var(--header-desktop);
+    }
+    .title1-desktop {
+        font: var(--title1-desktop);
+    }
+    .title2-desktop {
+        font: var(--title2-desktop);
+    }
+    .body-highlighted-desktop {
+        font: var(--body-highlighted-desktop);
+    }
+    .body-desktop {
+        font: var(--body-desktop);
+    }
+}
+
+.bg_emerald_green {
+    background: var(--emerald-green);
+}
+
+
+/*  ==================================
+
+    LAYOUT TOOLS 
+      
+    ================================== */
+
+.flex {
+    display: flex;
+}
+
+.aligncenter {
+    align-items: center;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.flex-start {
+    justify-content: flex-start;
+}
+
+.toColumn {
+    flex-direction: column;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.gap20 {
+    gap: 20px;
+}
+
+.pdlf10 {
+    padding: 10px;
+}
+
+.mCenter {
+    justify-content: center;
+    align-items: center;
+}
+
+.none-decoration {
+    text-decoration: none;
+}
+
+/* Largeurs et Hauteurs Sécurisées pour Mobile & Desktop */
+.w100vw {
+    width: 100%;
+}
+
+.hg100vh {
+    min-height: 100vh;
+} 
+
+.hg100vw {
+    min-height: 100vh;
+} 
+
+.w150 {
+    width: 100%;
+    max-width: 150px;
+}
+
+.w350 {
+    width: 100%;
+    max-width: 350px;
+}
+
+.w600 {
+    width: 100%;
+    max-width: 600px;
+}
+
+
+/*  ====================
+
+    RESET & BASE
+
+    ==================== */
+
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}

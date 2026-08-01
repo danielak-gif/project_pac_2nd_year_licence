@@ -1,0 +1,131 @@
+
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--deep-sea);
+    min-height: 100vh;
+}
+
+.login-form {
+    border:outset 1px white;
+    background: var(--deep-sea);
+    opacity: 80%;
+    border-radius: 15px;
+    padding : 20px;
+    margin: 20px 20px;
+    width:500px;
+}
+
+.lelogo {
+    width: 150px;
+}
+
+h2, p {
+    color: var(--off-white);
+}
+
+.info-email {
+    color: var(--off-white);
+    text-align:center;
+    max-width: 20vw;
+    word-wrap:break-word;
+}
+
+.reset-infolbl {
+    color: var(--off-white);
+    text-align:center;
+    max-width: 300px;
+    word-wrap:break-word;
+}
+
+input{
+    margin: 30px 30px;
+}
+
+.login_input, .password_input, .email_input {
+    background-color: var(--platinum20percent);
+    border: none;
+    color: var(--off-white);
+    font: var(--body-highlighted-mobile);
+    border-radius: 30px;
+    height: 50px;
+    width: 250px;
+    padding-left: 2vw; 
+}
+
+input::placeholder {
+    color: var(--off-white);
+    font : var(--body-highlighted-mobile);
+}
+
+a {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color: var(--pure-white);
+}
+
+.connexion {
+    border-radius: 30px;
+
+    background-color: var(--calm-blue20percent);
+    height: 60px;
+    width: 150px;
+    color: var(--off-white);
+    font: var(--body-highlighted-mobile);
+    margin: 19px 19px;
+}
+
+.connexionpwd {
+    border-radius: 30px;
+
+    background-color: var(--emerald-green20percent);
+    height: 60px;
+    width: 150px;
+    color: var(--off-white);
+    font: var(--body-highlighted-mobile);
+    margin: 19px 19px;
+}
+form {
+    height: 762px;
+}
+
+.message_sucess_emailsend {
+    color: var(--bright-blue);
+    text-align:center;
+    max-width: 20vw;
+    word-wrap:break-word;
+    padding-top: 20px;
+}
+
+.new-class-for-i {
+    font-size: 40px;
+}
+
+.return_page {
+    width: 300px;
+}
+
+.digit {
+    background: var(--platinum20percent);
+    width: 44px;
+    height: 60px;
+    border: none;
+    border-radius: 20px;
+    color: var(--off-white);
+    font: var(--body-highlighted-desktop);
+    padding-left: 9px;
+}
+
+.content-digits {
+    max-width: 400px;
+    align-items: center; 
+    justify-content: center;
+}

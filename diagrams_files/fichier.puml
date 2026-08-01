@@ -1,0 +1,152 @@
+@startuml Planche_UML
+
+skinparam linetype ortho
+left to right direction
+
+skinparam backgroundcolor white
+skinparam shadowing false
+
+' 🔥 AGRANDISSEMENT GLOBAL PLUS FORT
+skinparam nodesep 60
+skinparam ranksep 100
+
+skinparam package {
+    BackgroundColor transparent
+    BorderColor transparent
+}
+
+skinparam rectangle {
+    BackgroundColor white
+    BorderColor black
+}
+
+skinparam usecase {
+    BackgroundColor white
+    BorderColor black
+    ArrowColor black
+    BorderColor black
+}
+
+skinparam actor {
+    BackgroundColor white
+    BorderColor black
+    FontColor black
+}
+
+
+'=====================================================
+' ACTEURS
+'=====================================================
+
+actor "Administrateur" as Admin
+actor "Agent maritime" as Agmar
+actor "Décideur opérationnel" as Decideur
+actor "Auditeur" as Auditeur
+actor "Data Analyst" as Analyst
+
+' stabilisation layout
+Admin -[hidden]-> Analyst
+Agmar -[hidden]-> Auditeur
+
+'=====================================================
+' SYSTÈME
+'=====================================================
+
+rectangle "Système de prédiction du temps d'attente des navires" as SYS {
+
+    package " " as P1 {
+        usecase "Gérer compte utilisateur" as UC1
+        usecase "Consulter historique activités" as UC12
+        UC1 -[hidden]down-> UC12
+    }
+
+    package " " as P2 {
+        usecase "Compléter informations\nmanquantes ou obsolètes" as UC2
+        usecase "Actualiser programmation\n+ prédiction" as UC5
+        usecase "Exporter prédiction" as UC4
+        UC2 -[hidden]down-> UC5
+        UC5 -[hidden]down-> UC4
+    }
+
+    package " " as P3 {
+        usecase "Consulter prédiction" as UC6
+        usecase "Consulter Dashboard" as UC7
+        usecase "Exporter Dashboard" as UC8
+        UC6 -[hidden]down-> UC7
+        UC7 -[hidden]down-> UC8
+    }
+
+    package " " as P4 {
+        usecase "Suivre performance modèle" as UC9
+        usecase "Configurer Dashboard" as UC10
+        usecase "Réentraîner le modèle" as UC11
+        UC9 -[hidden]down-> UC10
+        UC10 -[hidden]down-> UC11
+    }
+
+    package " " as SEC {
+        usecase "S'authentifier" as UC3
+
+        ' 🔥 spacer invisible pour agrandir encore la hauteur
+        usecase " " as SP1
+        UC3 -[hidden]down-> SP1
+    }
+
+    '=====================================================
+    ' STRUCTURE
+    '=====================================================
+
+    P1 -[hidden]right-> P2
+    P2 -[hidden]right-> P3
+    P3 -[hidden]right-> P4
+
+    P1 -[hidden]down-> SEC
+    P2 -[hidden]down-> SEC
+    P3 -[hidden]down-> SEC
+    P4 -[hidden]down-> SEC
+
+    '=====================================================
+    ' INCLUDE
+    '=====================================================
+
+    UC1  .down.> UC3 : <<include>>
+    UC2  .down.> UC3 : <<include>>
+    UC5  .down.> UC3 : <<include>>
+    UC6  .down.> UC3 : <<include>>
+    UC7  .down.> UC3 : <<include>>
+    UC9  .down.> UC3 : <<include>>
+    UC10 .down.> UC3 : <<include>>
+    UC11 .down.> UC3 : <<include>>
+    UC12 .down.> UC3 : <<include>>
+
+    '=====================================================
+    ' EXTEND
+    '=====================================================
+
+    UC4 .left.> UC5 : <<extend>>
+    UC8 .left.> UC7 : <<extend>>
+
+}
+
+'=====================================================
+' ACTEURS
+'=====================================================
+
+Admin --- UC1
+Admin --- UC12
+
+Agmar --- UC2
+Agmar --- UC6
+
+Decideur --- UC6
+Decideur --- UC7
+Decideur --- UC9
+
+Auditeur --- UC12
+
+Analyst --- UC9
+Analyst --- UC10
+Analyst --- UC11
+Analyst --- UC7
+
+@enduml
