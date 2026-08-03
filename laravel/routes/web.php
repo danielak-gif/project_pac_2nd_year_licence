@@ -6,10 +6,6 @@ use App\Http\Controllers\EscaleController;
 use App\Http\Controllers\AuthController;
 
 
-
-
-
-
 Route::get('/', function () {
     return view('welcome');
 })->name('site.view');
@@ -17,8 +13,6 @@ Route::get('/', function () {
 Route::get('/404', function(){
     return view('/errors/404');
 });
-
-
 
 
 Route::middleware('guest')->group(function() {
@@ -33,31 +27,38 @@ Route::middleware('guest')->group(function() {
     Route::get('/verify-email', [App\Http\Controllers\AuthController::class, 'verifyemail'])->name('auth.verify-email');
 
     Route::post('/verify-email', [App\Http\Controllers\AuthController::class, 'doverifyemail'])->name('verifyemail.submit');
-
     
     Route::get('/reset_password', [App\Http\Controllers\AuthController::class, 'resetpassword'])->name('auth.resetpassword');
+});
+
+Route::middleware('auth')->group(function () { 
+    Route::get('/logout', [App\Http\Controllers\AuthController::class, 'logout'])->name('logout');
+});
+
+
+Route::middleware(['auth', 'can:manage-users'])->group(function () {
+
+    Route::get('/update-user/{id}', [App\Http\Controllers\ConfigUserController::class, 'update_user']);
+
+    Route::get('/delete-user/{id}', [App\Http\Controllers\ConfigUserController::class, 'delete_user']);
+
+    Route::get('/config-user', [App\Http\Controllers\ConfigUserController::class, 'liste_user']);
+
+    Route::post('/add-user', [App\Http\Controllers\ConfigUserController::class, 'index']);
+
+    Route::post('/add-user', [App\Http\Controllers\ConfigUserController::class, 'index']);
+    
+    Route::post('/update-user/traitement', [App\Http\Controllers\ConfigUserController::class, 'update_user_traitement']);
 
 });
 
-Route::middleware('auth')->group(function () {
 
-    Route::get('/logout', [App\Http\Controllers\AuthController::class, 'logout'])->name('logout');
-    
-
+Route::middleware(['auth', 'can:create-export-project'])->group(function () { 
     Route::get('/predict', function() {
         return view('predict');
     })->name('predict.view');
 
-    Route::get('/project', function() {
-        return view('/project/index');
-    })->name('project.index');
-
-
     Route::post('/project', [App\Http\Controllers\ProjectController::class, 'new_project'])->name('newproject');
-
-    Route::get('/project-sidebar', function() {
-        return view('/components/prediction-sidebar');
-    })->name('sidebar.index');
 
     Route::get('/project-year', function() {
         return view('/project/year');
@@ -65,24 +66,28 @@ Route::middleware('auth')->group(function () {
 
     Route::get('/project-year', function() {return view('/project/year');})->name('yearproject');
 
+});
+
+
+Route::middleware(['auth', 'can:view-prediction'])->group(function () { 
+    Route::get('/predict', function() {
+        return view('predict');
+    })->name('predict.view');
+
+    Route::get('/project', function() {
+        return view('/project/index');
+    })->name('project.index'); 
+
+    
+
     Route::get('/project-month', [App\Http\Controllers\ProjectController::class, 'show'])->name('monthproject');
 
-    Route::get('/update-user/{id}', [App\Http\Controllers\ConfigUserController::class, 'update_user']);
-
-    Route::get('/delete-user/{id}', [App\Http\Controllers\ConfigUserController::class, 'delete_user']);
-
-    Route::get('/config-user', [App\Http\Controllers\ConfigUserController::class, 'liste_user']);
- 
-    Route::post('/update-user/traitement', [App\Http\Controllers\ConfigUserController::class, 'update_user_traitement']);
-
-
-    Route::post('/add-user', [App\Http\Controllers\ConfigUserController::class, 'index']);
-
-    Route::post('/add-user', [App\Http\Controllers\ConfigUserController::class, 'index']);
-
-    Route::post('/escales-import', [EscaleController::class, 'import'])->name('escales.import');
+    Route::get('/project-sidebar', function() {
+        return view('/components/prediction-sidebar');
+    })->name('sidebar.index');
 
 });
+
 
 
 

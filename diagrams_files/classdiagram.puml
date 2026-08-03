@@ -23,26 +23,28 @@
         -password : String
         -login : String
         -role : TypeUtilisateur
-        + reinitialiserrMotdepasse(): Boolean
+        + creerCompte() : Boolean
+        + modifierCompte() : Boolean
+        +supprimerCompte() : Boolean
+        + reinitialiserMotdepasse(): Boolean
+        + activerDesactiver() : Boolean
     }
 
     class Resultat_Prediction {
         -id : Integer
         -temps_moyen_attente_rade : Float
-        -nombre_escales_analysés : Integer
+        -nombre_de_predictions : Integer
+        +calculerTempsMoyen() : Float
+        +exporterRapport() : file
+
     }
 
     class Correspondance {
         - id : Integer
         - colonne_brute : String 
         - colonne_cible : String 
-    }
-
-    enum TypeStatutEscale {
-        ANNONCE
-        CONFIRMEE
-        EN_COURS
-        CLOTUREE
+        + validerMapping() : Boolean
+        +modifierMapping() : Boolean
     }
 
     class Escale {
@@ -52,13 +54,10 @@
         -poste_a_quai_prevu : String
         -date_arrivee_rade : DateTime 
         -temps_attente_reel : Float
-        -volume_marchandise : Float    
+        -volume_marchandise : Float  
+        +enregistrerEscal() : Boolean  
     }
 
-    class Agence {
-        -id : Integer
-        -designation : String
-    }
 
     class Navire {
         -id : Integer
@@ -66,29 +65,17 @@
         -nom_navire : String
         -type_navire : String
         -nationalite_pavillon : String
+        +ajouterNavire() : Boolean
     }
-    
-    enum TypeAction {
-        TELEVERSER_FICHIER
-        CORRECTION_DONNEE
-        CONSULTER_MODELE
-        CONSULTER_PREDICTIONS
-        ACCEDER_PAGE_ACCUEIL
-        CONNEXION
-        DECONNEXION
 
-    } 
-
-    class Historique {
-        -id : Integer
-        -action : TypeAction
-        -description  : String
-        -created_at : String 
-    }
 
     class Prediction {
         -id: Integer
         -valeur_predite: Float
+        +genererPrediction() : Float
+    }
+    class Details  {
+        -created_at : Datetime
     }
 
 
@@ -96,15 +83,11 @@
     Utilisateur "*" -- "1..*" Role : " utiliser"
     Role "*" --> "1" TypeRole : "contenir"
     (Utilisateur,Role) .. Details 
-    Historique "  1..*  "  -->  " 1 " TypeAction : "renvoyer à"
-    TypeStatutEscale "1" <-- "*" Escale  : "contenir"
 
     Utilisateur "1" -- "*" Resultat_Prediction : " Consulter" 
     Resultat_Prediction "1..*"  --  "1" Correspondance : "avoir_un_lien" 
     Escale "0..* " -- "1 " Navire : "  faire référence"
-    Agence "1" -- "*" Escale : "intervenir"
-    Utilisateur "1" - "*" Historique : "  faire l'objet  "
+
     Resultat_Prediction "1" *-- "1..*" Prediction : "être composé"
     Escale "1" -- "*" Prediction : "être soumis"
-    Utilisateur "*" --o "1" Agence : "faire partit"
 @enduml 

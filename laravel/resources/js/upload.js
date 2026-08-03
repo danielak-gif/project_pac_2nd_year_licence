@@ -58,7 +58,43 @@ if (uploadForm) {
                     console.log('Mapping final constitué :', lesChoixDeMapping);
                     
                     // Ici tu peux envoyer 'lesChoixDeMapping' à ton backend via un autre fetch
-                    return;
+                  
+                    fetch('http://127.0.0.1:8001/subject_correspondence', {
+                        method : 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body : JSON.stringify(lesChoixDeMapping)
+                    }) 
+                    .then(response => response.json())
+                    .then(message => {
+                        console.log(message);
+                        
+                        console.log('le fichier est près à partir');
+
+                        
+                        fetch('http://127.0.0.1:8001/preprocessing', {
+                            method : 'POST',
+                            body : myBox
+                        }) 
+                        .then(response => response.json())
+                        .then(message => {
+                            console.log(message);
+
+                            fetch('http://127.0.0.1:8001/predict') 
+                            .then(response => response.json())
+                            .then(message => {
+                                console.log(message);
+                            })
+                            .catch (error => console.error('Erreur :', error))
+                        
+
+                        })
+                        .catch (error => console.error('Erreur :', error))
+                    })
+                    .catch (error => console.error('Erreur :', error))
+                    
+                    
                 }
 
                 const currentField = expectedFields[index];

@@ -33,12 +33,10 @@ actor "Décideur opérationnel" as Decideur
 actor "Data Analyst" as Analyst
 
 rectangle "Gestion opérationnelle" {
-    usecase "Gérer la demande de prédiction" as UC5
+    usecase "Creer un nouveau projet de prediction" as UC5
     usecase "Consulter prédiction" as UC6
-    usecase "Exporter prédiction" as UC4
     usecase "S'authentifier" as UC3
 
-    UC4 .> UC5 : <<extend>>
     UC5 .> UC3 : <<include>>
     UC6 .> UC3 : <<include>>
 }
@@ -61,20 +59,17 @@ skinparam linetype ortho
 left to right direction
 
 actor "Administrateur" as Admin
-actor "Auditeur" as Auditeur
 
 rectangle "Administration du système" {
 
     usecase "Gérer compte utilisateur" as UC1
-    usecase "Consulter historique activités" as UC12
     usecase "S'authentifier" as UC3
 
     UC1 .> UC3 : <<include>>
-    UC12 .> UC3 : <<include>>
 }
 
 Admin --- UC1
-Auditeur --- UC12
+
 
 @enduml
 
@@ -92,15 +87,13 @@ actor "Décideur opérationnel" as Decideur
 rectangle "Analyse et IA" {
 
     usecase "Suivre performance modèle" as UC9
-    usecase "Réentraîner le modèle" as UC11
     usecase "S'authentifier" as UC3
 
     UC9 .> UC3 : <<include>>
-    UC11 .> UC3 : <<include>>
 }
 
 Analyst --- UC9
-Analyst --- UC11
+
 
 Decideur --- UC9
 

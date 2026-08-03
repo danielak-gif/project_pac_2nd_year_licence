@@ -31,7 +31,7 @@ if (divForUser) {
                     <div class="flex space-between w350">
                         <label for="roles[]" class="title1-desktop ">Role</label>
                         <select name="roles[]" multiple>
-                            <option value="">-- Choisissez une valeur --</option>
+                            <option value="">-- Choisissez --</option>
                             <option value="ADMINISTRATEUR">ADMINISTRATEUR</option>
                             <option value="AUDITEUR">AUDITEUR</option>
                             <option value="DECIDEUR">DECIDEUR</option>

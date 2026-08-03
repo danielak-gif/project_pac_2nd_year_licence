@@ -16,12 +16,12 @@ class ConfigUserController extends Controller
     {
         $nom = $request->nom;
         $prenom = $request->prenom;
-        $nom_pt = strtolower($nom);
-        $prenom_pt = strtolower($prenom);
-        $login = "{$nom_pt}.{$prenom_pt}";
+        // 1 . Generation du login
+        $login = strtolower($request->nom) . '.' . strtolower($request->prenom);
 
-        $caract = "abcdefghijkmnopqrstuvwxyz0123456789@!&$";
-        $nb_caract= 6;
+
+        $caract = "abcdefghijkmnopqrstuvwxyz0123456789";
+        $nb_caract= 5;
         $resultat = "";
         for  ($i=1; $i <= $nb_caract; $i++){
 
@@ -43,12 +43,15 @@ class ConfigUserController extends Controller
             'password' => Hash::make("$code"),
         ]);
 
-        foreach (($request->roles) as $elm){
-            $lesroles = Role::all();
+        //4. Attributs des rôles 
+        $roleIds = Role::whereIn('nom', $request->roles)->pluck('id');
+        $user->roles()->attach($roleIds);
+        // foreach (($request->roles) as $elm){
+        //     $lesroles = Role::all();
             
-            $role = Role::where( 'nom', $elm)->get();
-            $user->roles()->attach($role);
-        }
+        //     $role = Role::where( 'nom', $elm)->get();
+        //     $user->roles()->attach($role);
+        // }
            
 
         
@@ -67,13 +70,14 @@ class ConfigUserController extends Controller
 
     public function liste_user()
     {
-        $users = User::paginate(10);
+        $users = User::with('roles')->paginate(10);
         return view('admin.config-users', compact('users'));
     } 
 
     public function update_user($id){
-        $users = User::find($id);
-        return view('admin.update', compact('users'));
+        $users = User::with('roles')->findOrFail($id);
+        $roles = Role::all();
+        return view('admin.update', compact('users','roles'));
     }
 
     public function update_user_traitement(Request $request){
@@ -81,127 +85,38 @@ class ConfigUserController extends Controller
             'nom' => 'required',
             'prenom' => 'required',
             'email' => 'required',
+            'roles' => 'nullable|array',
         ]);
-        $nom = $request->nom;
-        $prenom = $request->prenom;
-        $nom_pt = strtolower($nom);
-        $prenom_pt = strtolower($prenom);
-        $login = "{$nom_pt}.{$prenom_pt}";
 
-        $user = User::find($request->id);
-        $user->nom = $request->nom;
-        $user->prenom = $request->prenom;
-        $user->emailpro = $request->email;
-        $user->login = $login;
+        $login = strtolower($request->nom) . '.' . strtolower($request->prenom);
 
+        $user = User::findOrFail($request->id);
+        //  Mise à jour des informations de base 
+        $user->update([
+            'nom' => $request->nom,
+            'prenom' => $request->prenom,
+            'emailpro' => $request->email,
+            'login' => $login,
+        ]);
 
-        $roles = $user->roles()->get();
-        
-        $array_roles = array();
-        foreach (($request->roles) as $elm){
-            # Réindexation
-            $array_roles = array_values($array_roles); 
-            $array_roles[] = $elm;
+        // 2. Mise à jour des rôles 
+        // sync() supprime automatiquement les anciens rôles et ajoute les nouveaux
+        if ($request->has('roles')) {
+            $roleIds = Role::whereIn('nom', $request->roles)->pluck('id');
+            $user->roles()->sync($roleIds);
+        } else {
+            //Si  aucun rôle n'a été coché , on détache tout
+            $user->roles()->detach();
         }
-        
-
-        $count = count($array_roles);
-        $i = 0;    
-        foreach (($roles->toArray()) as $arrays){
-            $i += 1; 
-        }
-
-        $count_ini = count($roles->toArray());
-        if ($i > 1){
             
-            
-            if ($count_ini == $count){
-                $i = 0;
-                foreach (($roles->toArray()) as $array){
-                    $i += 1;
-                    $the_roles = Role::find($array["id"]);
-                    $user->roles()->detach($the_roles);
-                    $role = Role::where( 'nom', $array_roles[$i-1])->get();
-                    $user->roles()->attach($role);
-                }
-            }
-
-
-            if ($count_ini < $count){
-                $i = 0;
-                foreach (($roles->toArray()) as $array){
-                    $i += 1;
-                    $the_roles = Role::find($array["id"]);
-                    $user->roles()->detach($the_roles);
-                    $role = Role::where( 'nom', $array_roles[$i-1])->get();
-                    $user->roles()->attach($role);
-                }
-
-                for ($t = $i; $t< $count + 1; $t++){
-                    $role = Role::where( 'nom', $array_roles[$t-1])->get();
-                    $user->roles()->attach($role);
-                }
-            }
-
-            if ($count_ini > $count){
-                $i = 0;
-                foreach (($roles->toArray()) as $array){
-                    $i += 1;
-                    if ($i > $count){
-                        $the_roles = Role::find($array["id"]);     
-                        $user->roles()->detach($the_roles);
-                        
-                    }else {
-                        $the_roles = Role::find($array["id"]);
-                        $user->roles()->detach($the_roles);
-                        $role = Role::where( 'nom', $array_roles[$i-1])->get();
-                        $user->roles()->attach($role);
-                    }
-                }
-            }
-
-        }else {
-
-            if ($count_ini == $count){
-                foreach (($roles->toArray()) as $array){
-                    $i += 1;
-                    $the_roles = Role::find($array["id"]);
-                    $user->roles()->detach($the_roles);
-                    $role = Role::where( 'nom', $array_roles[0])->get();
-                    $user->roles()->attach($role);
-                }
-            }
-
-
-            if ($count_ini < $count){
-                $i = 0;
-                foreach (($roles->toArray()) as $array){
-                for ($t = $i; $t< $count; $t++){
-                    $i += 1;
-                    if ($i > $count_ini){
-
-                        $role = Role::where( 'nom', $array_roles[$i-1])->get();    
-                        $user->roles()->attach($roles);
-                    }else {
-
-                        $the_roles = Role::find($array["id"]);
-                        $user->roles()->detach($the_roles);
-                        $role = Role::where( 'nom', $array_roles[$i-1])->get();
-                        $user->roles()->attach($role);
-                    }    
-                }
-                }
-            }
-        }          
-      
-               
-            $user->update();
-            return redirect('/config-user')->with('status', 'L\'utilisateur a bien été modifié avec succès');
+        return redirect('/config-user')->with('status', 'L\'utilisateur a bien été modifié avec succès');
 
     }
 
     public function delete_user($id){
-        $user = User::find($id);
+        $user = User::findOrFail($id);
+        // supprimer la relation dan la table pivot puis l'utilisateur
+        $user->roles()->detach();
         $user->delete();
         return redirect('/config-user')->with('status', 'L\'utilisateur a bien été supprimé avec succès');
     }

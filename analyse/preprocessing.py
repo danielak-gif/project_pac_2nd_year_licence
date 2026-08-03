@@ -153,7 +153,7 @@ async def preprocessing(
         #
         #--------------------------------------------------------------------------
 
-        df.dropna(inplace=True, axis=0, subset=[Numero_IMO, Nom_Navire, Type_Navire, Volume_Marchandise, Nationalite_Pavillon, Type_Cargaison, Agent_Maritime, Poste_A_Quai_Prevu, HEURE_arr_rade, MOIS_arr_rade, ANNEE_arr_rade, SEMAINE_arr_rade, Temps_Attente])
+        df.dropna(inplace=True, axis=0, subset=[Numero_IMO, Nom_Navire, Type_Navire, Volume_Marchandise, Nationalite_Pavillon, Type_Cargaison, Agent_Maritime, Poste_A_Quai_Prevu, HEURE_arr_rade, MOIS_arr_rade, ANNEE_arr_rade, SEMAINE_arr_rade])
         df = df.reset_index(drop=True)
 
         

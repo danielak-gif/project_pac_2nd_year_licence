@@ -16,17 +16,21 @@
                 <li>
                     <a href="/">Accueil</a>
                 </li>
+                @can('view-prediction') 
                 <li>
                     <a href="/predict">Prédiction</a>
                 </li>
+                @endcan
+                @can('manage-users')
                 <li>
                     <a href="/config-user">config User</a>
                 </li>
-                <div>
+                @endcan
+                <li>
                     
-                    <a href="{{ route('logout') }}">Se déconnecter</a>
+                    <a href="{{ route('logout') }}" style="border-radius: 12px; border-width: 35px; border:none ; background : var(--emerald-green); text-decoration: none;">Se déconnecter</a>
                     
-                </div>         
+                </li>         
             </nav>
             @endauth
             @guest
@@ -38,10 +42,10 @@
                     <a href="{{ route('auth.login') }}">Prédiction</a>
                 </li>
                 <li>
-                    <a href="{{ route('auth.login') }}">Dashboard</a>
+                    <a href="{{ route('auth.login') }}">Historique</a>
                 </li>      
                 <li>
-                    <a style=" background: var(--ocean-blue); border-radius: 12px; height:19px; border-width: 25px; border:none;" href="{{ route('auth.login') }}">Se connecter</a>
+                    <a style=" background: var(--bright-blue); border-radius: 12px; border-width: 25px; border:none;" href="{{ route('auth.login') }}">Se connecter</a>
                 </li>     
             </nav>
             @endguest

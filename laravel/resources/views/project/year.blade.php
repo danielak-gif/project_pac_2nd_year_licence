@@ -19,7 +19,7 @@
         
     >
         <div class="flex toColumn aligncenter">
-            <form action=" {{ route('escales.import') }}" id="uploadfile"  method="POST" enctype="multipart/form-data" acceptcharset="utf-8" class="flex toColumn aligncenter gap20 form-televerser w600 ">
+            <form action="" id="uploadfile"  method="POST" enctype="multipart/form-data" acceptcharset="utf-8" class="flex toColumn aligncenter gap20 form-televerser w600 ">
                 @csrf
                 <span class="televerser_lbl" >
                     <label for="" class="title1-desktop wh-cl">TELEVERSER VOTRE FICHIER ICI (xlsx ou csv)</label>

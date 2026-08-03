@@ -1,0 +1,173 @@
+@startuml Auth
+
+' Configuration style rapport
+skinparam style strictuml
+autonumber 1
+skinparam SequenceMessageAlignment center
+skinparam monochrome true
+skinparam shadowing false
+
+actor "Utilisateur" as user
+participant "Interface de Connexion" as UI
+participant "AuthController" as Auth
+database "PostgreSQL" as BD
+
+' 1. Saisie utilisateur -> Interface (Synchrone)
+user -> UI : Saisit login et mot de passe
+activate UI
+
+' 2. Requete HTTP POST -> AuthController (Synchrone)
+UI -> Auth : Envoie les identifiants (POST /login)
+activate Auth
+
+' 3. Requete SQL -> Base de donnees (Synchrone)
+Auth -> BD : Recherche de l'utilisateur par login
+activate BD
+
+' 4. Retour des donnees BD (Retour de procedure)
+BD --> Auth : Retourne l'utilisateur (avec son mot de passe hashé)
+deactivate BD
+
+' Traitement interne
+note over Auth : Hache le mot de passe saisi\net le compare au hash de la BD
+
+alt Mot de passe valide
+    Auth -> Auth : Génère la session / token
+    
+    ' 5. Reponse HTTP (Retour de procedure)
+    Auth --> UI : Redirection (Page d'accueil / 200 OK)
+    
+    ' 6. Affichage final (Retour de procedure)
+    UI --> user : Affiche la page d'accueil de l'application
+else Mot de passe incorrect ou utilisateur introuvable
+    ' Reponse HTTP d'erreur (Retour de procedure)
+    Auth --> UI : Retourne une erreur (401 Unauthorized)
+    deactivate Auth
+    
+    ' Affichage erreur (Retour de procedure)
+    UI --> user : Affiche le message "Login ou mot de passe incorrect"
+    deactivate UI
+end
+
+@enduml
+
+@startuml CreateProject
+title Diagramme de Séquence - Création de projet et Prédiction IA
+
+' Configuration style rapport
+skinparam style strictuml
+autonumber 1
+skinparam SequenceMessageAlignment center
+skinparam monochrome true
+skinparam shadowing false
+
+actor "Data Analyst" as DA
+participant "Interface Web (JS)" as JS
+participant "SendingFileController\n(Laravel :8000)" as Laravel
+participant "APIRouter / Service IA\n(FastAPI :8001)" as FastAPI
+participant "ProjectController\n(Laravel :8000)" as ProjectCtrl
+database "PostgreSQL" as BD
+
+' ==========================================
+' RÉFÉRENCE AU DIAGRAMME D'AUTHENTIFICATION
+' ==========================================
+ref over DA, JS, BD : S'authentifier
+
+' Étape 1 : Téléversement initial et extraction des colonnes
+DA -> JS : Téléverse le fichier d'escales
+activate JS
+
+JS -> Laravel : Envoie le fichier (POST /api/sending_file via fetch)
+activate Laravel
+Laravel --> JS : Renvoie la liste des colonnes extraites
+deactivate Laravel
+
+' Étape 2 : Mapping par l'utilisateur
+DA -> JS : Effectue le mapping des colonnes 
+
+' Étape 3 : Traitement Machine Learning via FastAPI
+JS -> FastAPI : Transmet le fichier et le mapping (POST /preprocessing et POST /subject_correspondence et GET /predict)
+activate FastAPI
+
+note over FastAPI : Analyse, encodage des données\net prédiction (/predict avec les fichiers .pkl)
+
+FastAPI --> JS : Renvoie directement la réponse / statut de fin
+deactivate JS
+
+' Étape 4 : FastAPI envoie le fichier de prédiction à Laravel (Serveur à Serveur)
+FastAPI -> ProjectCtrl : Envoie le fichier CSV de prédiction (POST /api/csv)
+activate ProjectCtrl
+
+ProjectCtrl -> ProjectCtrl : Sauvegarde le fichier CSV\ndans storage/app/public/csv/
+
+ProjectCtrl --> FastAPI : Confirmation d'enregistrement (200 OK)
+deactivate ProjectCtrl
+deactivate FastAPI
+
+' Étape 5 : Affichage côté client
+JS --> DA : Affiche le message de succès
+deactivate JS
+
+@enduml
+
+
+@startuml TrainModel
+title Diagramme de Séquence - Entraînement du Modèle IA
+
+' Configuration style rapport
+skinparam style strictuml
+autonumber 1
+skinparam SequenceMessageAlignment center
+skinparam monochrome true
+skinparam shadowing false
+
+actor "Data Analyst" as DA
+participant "Interface Web (JS)" as JS
+participant "SendingFileController\n(Laravel :8000)" as Laravel
+participant "APIRouter / Service IA\n(FastAPI :8001)" as FastAPI
+participant "ModelController\n(Laravel :8000)" as ModelCtrl
+database "PostgreSQL" as BD
+
+' ==========================================
+' RÉFÉRENCE AU DIAGRAMME D'AUTHENTIFICATION
+' ==========================================
+ref over DA, JS, BD : S'authentifier
+
+' 1. Upload & Extraction des colonnes
+DA -> JS : Téléverse le fichier d'entraînement
+activate JS
+
+JS -> Laravel : Envoie le fichier (POST /api/sending_file via fetch)
+activate Laravel
+Laravel --> JS : Renvoie la liste des colonnes extraites
+deactivate Laravel
+
+' 2. Configuration & Mapping
+DA -> JS : Sélectionne les features, la cible (target) et les hyperparamètres
+
+' 3. Lancement de l'entraînement via FastAPI
+JS -> FastAPI : Transmet le fichier, le mapping et la config (POST /preprocessing, POST /subject_correspondence et GET/train)
+activate FastAPI
+
+note over FastAPI : Prétraitement, entraînement du modèle,\ngénération de fichier .pkl du model et dufichier .pkl pour les caractéristiques\net calcul des métriques métier
+
+FastAPI --> JS : Renvoie le statut de fin d'entraînement
+
+' 4. Enregistrement des résultats dans Laravel (Serveur à Serveur)
+FastAPI -> ModelCtrl : Transmet métriques, performances et temps moyen d'attente en rade (POST /api/models_store)
+activate ModelCtrl
+
+ModelCtrl -> BD : Enregistre le modèle, les performances et le temps moyen d'attente
+activate BD
+BD --> ModelCtrl : Confirmation de la sauvegarde
+deactivate BD
+
+ModelCtrl --> FastAPI : Confirmation d'enregistrement (200 OK)
+deactivate ModelCtrl
+deactivate FastAPI
+
+' 5. Notification finale à l'utilisateur
+JS --> DA : Affiche le message de succès, les performances et le temps moyen d'attente en rade
+deactivate JS
+
+@enduml

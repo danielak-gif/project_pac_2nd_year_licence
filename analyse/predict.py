@@ -136,10 +136,11 @@ async def predict():
 
     
 
-    dataframe_final = dataframe_final.drop(columns=['id_ligne_originale'])
+    dataframe_final = dataframe_final.drop(columns=['id_ligne_originale', Numero_IMO, ])
 
 
-    dataframe_final.to_csv('services/file_to_send/finalfile.csv', index=False)
+
+    dataframe_final.to_csv('services/file_to_send/finalfile_tosend.csv', index=False)
 
     features = features_model + ['id_ligne_originale'] 
     dataframe_final 

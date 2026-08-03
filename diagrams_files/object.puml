@@ -1,0 +1,74 @@
+@startuml objectDiagram
+skinparam linetype ortho
+skinparam object {
+  BorderColor #000000
+}
+
+' Utilisation des balises <u>...</u> pour souligner les titres des objets
+object "<u>:Role</u>" as daRole {
+  id = 1
+  nom = "DATA_ANALYST"
+}
+
+object "<u>:Utilisateur</u>" as user1 {
+  id = 42
+  nom = "Kouassi"
+  prenom = "Jean"
+  emailpro = "j.kouassi@gmail.com"
+  password = "$2y$10$e8.Z/yYx8kR7V8X5J2yOce5Z9V..."
+  login = "kouassi.jean"
+}
+
+object "<u>:Details</u>" as attribution1 {
+  created_at = "2026-08-01 09:00:00"
+}
+
+object "<u>:Correspondance</u>" as map1 {
+  id = 5
+  colonne_brute = "eta_vessel"
+  colonne_cible = "date_arrivee_rade"
+}
+
+
+object "<u>:Navire</u>" as navire1 {
+  id = 12
+  numero_IMO = "9484352"
+  nom_navire = "MSC ALEXANDRA"
+  type_navire = "Porte-conteneurs"
+  nationalite_pavillon = "Panama"
+}
+
+object "<u>:Escale</u>" as escale1 {
+  id = 88
+  numero_escale = "ESC-2026-0801"
+  type_cargaison = "Conteneurs"
+  poste_a_quai_prevu = "Quai 5"
+  date_arrivee_rade = "2026-08-01 14:30:00"
+  temps_attente_reel = 12.5
+  volume_marchandise = 1500.0
+}
+
+object "<u>:Prediction</u>" as pred1 {
+  id = 201
+  valeur_predite = 11.8
+}
+
+object "<u>:Resultat_Predictions</u>" as res1 {
+  id = 10
+  temps_moyen_attente_rade = 11.8
+  nombre_escales_analyses = 100
+}
+
+' ==========================================
+' RELATIONS
+' ==========================================
+
+user1 -- attribution1
+attribution1 -- daRole
+navire1 -- escale1
+escale1 -- pred1
+res1 -- pred1
+res1 -- map1
+user1 -- res1
+
+@endl

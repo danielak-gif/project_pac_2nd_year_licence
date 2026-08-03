@@ -11,5 +11,4 @@ enum TypeRole : string
     case AGENT_MARITIME = 'AGENT_MARITIME';
     case DATA_ANALYST = 'DATA_ANALYST';
     
-    case NULL = "";
 }
