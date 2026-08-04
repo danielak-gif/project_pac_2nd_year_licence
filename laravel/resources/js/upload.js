@@ -18,18 +18,15 @@ if (uploadForm) {
 
             // 1. Définition des champs attendus
             const expectedFields = [
+                { key: "numero_escale", label: "numero_escale" },
                 { key: "numero_IMO", label: "Numero_IMO" },
-                { key: "nom_navire", label: "Nom_Navire" },
                 { key: "type_navire", label: "Type_Navire" },
                 { key: "volume_marchandise", label: "Volume_Marchandise" },
                 { key: "nationalite_pavillon", label: "Nationalite_Pavillon" },
                 { key: "type_cargaison", label: "Type_Cargaison" },
                 { key: "agent_maritime", label: "Agent_Maritime" },
                 { key: "poste_a_quai_prevu", label: "Poste_A_Quai_Prevu" },
-                { key: "poste_a_quai_reel", label: "Poste_A_Quai_Reel" },
                 { key: "date_arrivee_rade", label: "Date_Arrivee_Rade" },
-                { key: "date_depart_rade", label: "Date_Depart_Rade" },
-                { key: "temps_attente_rade", label: "Temps_Attente_Rade" }
             ];
 
             let lesChoixDeMapping = {};
@@ -44,7 +41,6 @@ if (uploadForm) {
             // En-tête fixe
             zoneMapping.innerHTML = `
                 <div class="flex toColumn gap20">
-                    <label class="title2-desktop wh-cl text-center">Veuillez nous renseigner sur certains champs</label><br>
                     <p class="wh-cl text-center">Choisissez une seule valeur par champ</p>
                 </div>
             `;

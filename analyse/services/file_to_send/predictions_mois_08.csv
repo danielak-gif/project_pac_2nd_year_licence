@@ -1,0 +1,9 @@
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
+1,60,ESC_2026_080,NAVIRE_VRAQUIER_80,Vraquier,7821,France,Vehicules,MAERSK Benin,P02,2026-08-06 00:00:00,0,8,2026,32,0.0,19.86,Normal
+2,61,ESC_2026_056,NAVIRE_NAVIRE_DE_PÊCHE_56,Navire de pêche,38440,Bénin,Marchandises diverses,GETMA,P06,2026-08-07 00:00:00,0,8,2026,32,1.0,20.57,Normal
+3,62,ESC_2026_032,NAVIRE_PÉTROLIER_32,Pétrolier,28869,France,Marchandises diverses,GETMA,P04,2026-08-08 00:00:00,0,8,2026,32,2.0,26.85,Normal
+4,63,ESC_2026_008,NAVIRE_VRAQUIER_8,Vraquier,44262,Bénin,Vrac liquide,AGL Benin,P03,2026-08-09 00:00:00,0,8,2026,32,2.0,30.36,Normal
+5,64,ESC_2026_092,NAVIRE_NAVIRE_DE_PÊCHE_92,Navire de pêche,1633,France,Marchandises diverses,AGL Benin,P07,2026-08-18 12:00:00,12,8,2026,34,0.0,10.18,Fluidifié
+6,65,ESC_2026_068,NAVIRE_PÉTROLIER_68,Pétrolier,42972,Togo,Vrac liquide,GETMA,P01,2026-08-19 12:00:00,12,8,2026,34,1.0,30.88,Normal
+7,66,ESC_2026_044,NAVIRE_VRAQUIER_44,Vraquier,44368,Chine,Marchandises diverses,MSC Benin,P08,2026-08-20 12:00:00,12,8,2026,34,2.0,30.14,Normal
+8,67,ESC_2026_020,NAVIRE_NAVIRE_DE_PÊCHE_20,Navire de pêche,1242,Liberia,Vrac liquide,SOCOPAO,P08,2026-08-21 12:00:00,12,8,2026,34,2.0,10.49,Fluidifié

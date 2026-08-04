@@ -1,6 +1,7 @@
 #AKONDE Daniel
 
  # clés de référence 
+CLE_NUMERO_ESCALE = "numero_escale"
 CLE_NUMERO_IMO = "numero_imo"
 CLE_NOM_NAVIRE = "nom_navire"
 CLE_TYPE_NAVIRE = "type_navire"

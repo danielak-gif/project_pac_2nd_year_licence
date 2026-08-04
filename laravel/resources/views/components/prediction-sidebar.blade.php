@@ -13,17 +13,19 @@
 
     <!-- Liste des mois -->
     <div class="flex toColumn month-list">
-        <a href="{{ route('monthproject') }}" target="content">Aperçu Prediction</a>
-        {{-- <a href="#" target="">Février</a>
-        <a href="#" target="">Mars</a>
-        <a href="#" target="">Avril</a>
-        <a href="#" target="">Mai</a>
-        <a href="#" target="">Juin</a>
-        <a href="#" target="">Juillet</a>
-        <a href="#" target="">Août</a>
-        <a href="#" target="">Septembre</a>
-        <a href="#" target="">Octobre</a>
-        <a href="#" target="">Novembre</a>
-        <a href="#" target="">Décembre</a> --}}
+        @php
+        $les_mois = [
+            '01' => 'Janvier' , '02' => 'Février', '03' => 'Mars', '04' => 'Avril', '05' => 'Mai', '06' => 'Juin', 
+            '07' => 'Juillet', '08' => 'Août', '09' => 'Septembre', 
+            '10' => 'Octobre', '11' => 'Novembre', '12' => 'Décembre'
+        ];
+        @endphp
+        
+            @foreach ($les_mois as $num => $nom )
+            <a href="{{ route('monthproject', ['mois' => $num ]) }}" target="content" >
+                {{ $nom }}
+            </a>
+            @endforeach
+     
     </div>
 </nav>

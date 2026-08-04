@@ -20,7 +20,7 @@ class ConfigUserController extends Controller
         $login = strtolower($request->nom) . '.' . strtolower($request->prenom);
 
 
-        $caract = "abcdefghijkmnopqrstuvwxyz0123456789";
+        $caract = "0123456789";
         $nb_caract= 5;
         $resultat = "";
         for  ($i=1; $i <= $nb_caract; $i++){

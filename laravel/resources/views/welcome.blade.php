@@ -18,7 +18,7 @@
                     </svg>
                 </div>
                 <div class="stat-content">
-                    <h3 class="counter" data-target="12345">0</h3>
+                    <h3 class="counter" data-target="19998">0</h3>
                     <p>Escales analysées</p>
                 </div>
             </div>
@@ -31,7 +31,7 @@
                     </svg>
                 </div>
                 <div class="stat-content">
-                    <h3><span class="counter" data-target="72">0</span></h3>
+                    <h3><span class="counter" data-target="74">0</span></h3>
                     <p>Précision du modèle ML</p>
                 </div>
             </div>
@@ -45,8 +45,8 @@
                 </svg> 
                 </div>
                 <div class="stat-content">
-                    <h3><span class="counter" data-target="18">0</span></h3>
-                    <p>Temps d'attente Moyen</p>
+                    <h3><span class="counter" data-target="30">0</span></h3>
+                    <p>Temps d'attente Moyen des Vraquiers</p>
                 </div>
             </div>
         </div>

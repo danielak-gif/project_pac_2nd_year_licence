@@ -1,0 +1,9 @@
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
+1,68,ESC_2026_081,NAVIRE_CARGO_GÉNÉRAL_81,Cargo général,2342,Marshall Islands,Vrac solide,MSC Benin,P04,2026-09-07 03:00:00,3,9,2026,37,0.0,12.4,Fluidifié
+2,69,ESC_2026_057,NAVIRE_NAVIRE_FRIGORIFIQUE_57,Navire frigorifique,1404,France,Conteneurs,MSC Benin,P01,2026-09-08 03:00:00,3,9,2026,37,1.0,11.58,Fluidifié
+3,70,ESC_2026_033,NAVIRE_REMORQUEUR_33,Remorqueur,9209,France,Vrac liquide,MAERSK Benin,P07,2026-09-09 03:00:00,3,9,2026,37,2.0,12.79,Normal
+4,71,ESC_2026_009,NAVIRE_CARGO_GÉNÉRAL_9,Cargo général,30933,Bénin,Vrac solide,GETMA,P01,2026-09-10 03:00:00,3,9,2026,37,2.0,20.55,Normal
+5,72,ESC_2026_093,NAVIRE_NAVIRE_FRIGORIFIQUE_93,Navire frigorifique,2792,France,Marchandises diverses,AGL Benin,P04,2026-09-19 15:00:00,15,9,2026,38,0.0,11.66,Fluidifié
+6,73,ESC_2026_069,NAVIRE_REMORQUEUR_69,Remorqueur,42935,Togo,Conteneurs,AGL Benin,P07,2026-09-20 15:00:00,15,9,2026,38,1.0,22.0,Normal
+7,74,ESC_2026_045,NAVIRE_CARGO_GÉNÉRAL_45,Cargo général,11456,Chine,Vehicules,GETMA,P02,2026-09-21 15:00:00,15,9,2026,39,2.0,15.04,Normal
+8,75,ESC_2026_021,NAVIRE_NAVIRE_FRIGORIFIQUE_21,Navire frigorifique,33076,Bénin,Vrac liquide,AGL Benin,P02,2026-09-22 15:00:00,15,9,2026,39,2.0,20.47,Normal

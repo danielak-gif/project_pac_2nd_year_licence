@@ -1,0 +1,10 @@
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
+1,9,ESC_2026_050,NAVIRE_PÉTROLIER_50,Pétrolier,18493,Chine,Vrac solide,SOCOPAO,P03,2026-02-01 06:00:00,6,2,2026,5,0.0,23.54,Normal
+2,10,ESC_2026_026,NAVIRE_VRAQUIER_26,Vraquier,25696,Chine,Vrac liquide,SOCOPAO,P07,2026-02-02 06:00:00,6,2,2026,6,1.0,24.86,Normal
+3,11,ESC_2026_002,NAVIRE_NAVIRE_DE_PÊCHE_2,Navire de pêche,7864,Liberia,Vrac liquide,MSC Benin,P08,2026-02-03 06:00:00,6,2,2026,6,2.0,12.16,Fluidifié
+4,12,ESC_2026_086,NAVIRE_PÉTROLIER_86,Pétrolier,12916,Marshall Islands,Vrac solide,MAERSK Benin,P05,2026-02-12 18:00:00,18,2,2026,7,0.0,21.92,Normal
+5,13,ESC_2026_062,NAVIRE_VRAQUIER_62,Vraquier,26005,Marshall Islands,Vrac liquide,MSC Benin,P06,2026-02-13 18:00:00,18,2,2026,7,1.0,24.87,Normal
+6,14,ESC_2026_038,NAVIRE_NAVIRE_DE_PÊCHE_38,Navire de pêche,42488,France,Conteneurs,GETMA,P01,2026-02-14 18:00:00,18,2,2026,7,2.0,21.59,Normal
+7,15,ESC_2026_014,NAVIRE_PÉTROLIER_14,Pétrolier,9133,Chine,Vrac solide,MAERSK Benin,P04,2026-02-15 18:00:00,18,2,2026,7,2.0,21.11,Normal
+8,16,ESC_2026_098,NAVIRE_VRAQUIER_98,Vraquier,28097,Chine,Vrac solide,SOCOPAO,P04,2026-02-24 06:00:00,6,2,2026,9,0.0,25.27,Normal
+9,17,ESC_2026_074,NAVIRE_NAVIRE_DE_PÊCHE_74,Navire de pêche,39604,Bénin,Conteneurs,SOCOPAO,P03,2026-02-25 06:00:00,6,2,2026,9,1.0,20.75,Normal

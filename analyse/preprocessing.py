@@ -61,6 +61,7 @@ async def preprocessing(
   
 
         # variables changeables ou intermédiares
+        Numero_Escale = "numero_escale"
         Numero_IMO = "numero_IMO"
         Nom_Navire = "nom_navire"
         Type_Navire = "type_navire"
@@ -141,7 +142,8 @@ async def preprocessing(
     
             if headers[key] == CLE_TEMPS_ATTENTE : 
                 Temps_Attente = key
-    
+            if headers[key] == CLE_NUMERO_ESCALE : 
+                Numero_Escale = key 
         
         
                                                       
@@ -153,8 +155,18 @@ async def preprocessing(
         #
         #--------------------------------------------------------------------------
 
-        df.dropna(inplace=True, axis=0, subset=[Numero_IMO, Nom_Navire, Type_Navire, Volume_Marchandise, Nationalite_Pavillon, Type_Cargaison, Agent_Maritime, Poste_A_Quai_Prevu, HEURE_arr_rade, MOIS_arr_rade, ANNEE_arr_rade, SEMAINE_arr_rade])
+        df.dropna(inplace=True, axis=0, subset=[Numero_IMO, Type_Navire, Volume_Marchandise, Nationalite_Pavillon, Type_Cargaison, Agent_Maritime, Poste_A_Quai_Prevu, HEURE_arr_rade, MOIS_arr_rade, SEMAINE_arr_rade])
         df = df.reset_index(drop=True)
+        # Trier les dates
+        df = df.sort_values("date_arrivee_rade"). reset_index(drop=True)
+
+
+        densite_48h = "densite_48h"
+        df[densite_48h] = (
+        df.rolling("48h", on=Date_Arrivee_Rade, closed="left")[Numero_Escale]
+            .count()
+            .fillna(0)
+        )
 
         
 
@@ -171,6 +183,7 @@ async def preprocessing(
         df.to_csv(f'services/tmp/{content.filename}') 
 
         headers["filename_brut"] = f'{content.filename}'
+        headers[densite_48h] = "densite_48h"
 
         with open("dict_mapping.json", "w") as map1 :
 
@@ -186,7 +199,7 @@ async def preprocessing(
 
 
 
-        df_to_encode = df[[Type_Navire,Nationalite_Pavillon,  Type_Cargaison, Agent_Maritime, Poste_A_Quai_Prevu, HEURE_arr_rade, MOIS_arr_rade, SEMAINE_arr_rade,Volume_Marchandise, Temps_Attente]]
+        df_to_encode = df[[Type_Navire,Nationalite_Pavillon,  Type_Cargaison, Agent_Maritime, Poste_A_Quai_Prevu, HEURE_arr_rade, MOIS_arr_rade, SEMAINE_arr_rade,Volume_Marchandise,densite_48h]]
 
         encoder = OneHotEncoder(sparse_output=False)
 
@@ -200,7 +213,7 @@ async def preprocessing(
 
         
 
-        final_df_without_time = final_df.drop(columns=Temps_Attente)
+        final_df_without_time = final_df
         features_list = list(final_df_without_time.columns)
 
         final_df["id_ligne_originale"] = df["id_ligne_originale"]
@@ -212,12 +225,13 @@ async def preprocessing(
         try:
             with open('services/features/features_list.pkl', 'rb') as file1 :
                 features_model = pickle.load(file1)
-                if (len(features_model) != len(features_list)) :
-                    with open('services/features/features_list2.pkl', 'wb') as file2 :        
-                        pickle.dump(features_list, file2)
+
+            colonnes_a_garder = features_model + ['id_ligne_originale']
+            final_df = final_df.reindex(columns=colonnes_a_garder, fill_value = 0)
+
         except :
-            with open('services/features/features_list.pkl', 'wb') as file :        
-                pickle.dump(features_list, file)
+            print("error")
+            
 
         final_df.to_csv('services/tmp/fichier_encoded.csv')
 

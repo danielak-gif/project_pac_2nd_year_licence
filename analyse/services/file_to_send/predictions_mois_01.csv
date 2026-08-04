@@ -1,0 +1,10 @@
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
+1,0,ESC_2026_025,NAVIRE_ROULIER_(RO-RO)_25,Roulier (Ro-Ro),6262,France,Vrac liquide,SOCOPAO,P05,2026-01-01 03:00:00,3,1,2026,1,0.0,12.37,Fluidifié
+2,1,ESC_2026_001,NAVIRE_CHIMIQUIER_1,Chimiquier,17479,Togo,Vrac liquide,AGL Benin,P05,2026-01-02 03:00:00,3,1,2026,1,1.0,22.96,Normal
+3,2,ESC_2026_085,NAVIRE_PORTE-CONTENEURS_85,Porte-conteneurs,23717,France,Vrac liquide,SOCOPAO,P08,2026-01-11 15:00:00,15,1,2026,2,0.0,17.04,Normal
+4,3,ESC_2026_061,NAVIRE_ROULIER_(RO-RO)_61,Roulier (Ro-Ro),29583,Chine,Vrac liquide,SOCOPAO,P08,2026-01-12 15:00:00,15,1,2026,3,1.0,18.86,Normal
+5,4,ESC_2026_037,NAVIRE_CHIMIQUIER_37,Chimiquier,10772,Liberia,Vrac solide,GETMA,P08,2026-01-13 15:00:00,15,1,2026,3,2.0,20.86,Normal
+6,5,ESC_2026_013,NAVIRE_PORTE-CONTENEURS_13,Porte-conteneurs,9018,Marshall Islands,Vrac solide,MAERSK Benin,P04,2026-01-14 15:00:00,15,1,2026,3,2.0,13.07,Normal
+7,6,ESC_2026_097,NAVIRE_ROULIER_(RO-RO)_97,Roulier (Ro-Ro),42071,Bénin,Vehicules,AGL Benin,P04,2026-01-23 03:00:00,3,1,2026,4,0.0,22.1,Normal
+8,7,ESC_2026_073,NAVIRE_CHIMIQUIER_73,Chimiquier,4098,Panama,Vrac solide,MSC Benin,P02,2026-01-24 03:00:00,3,1,2026,4,1.0,19.19,Fluidifié
+9,8,ESC_2026_049,NAVIRE_PORTE-CONTENEURS_49,Porte-conteneurs,10965,Chine,Marchandises diverses,SOCOPAO,P01,2026-01-25 03:00:00,3,1,2026,4,2.0,13.65,Normal

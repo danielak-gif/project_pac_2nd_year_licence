@@ -137,8 +137,8 @@ class AuthController extends Controller
         $user = User::find($request->user_id);
 
         if ($user){
-            $caract = "abcdefghijkmnopqrstuvwxyz0123456789@!&$";
-            $nb_caract= 6;
+            $caract = "0123456789";
+            $nb_caract= 5;
             $resultat = "";
             for  ($i=1; $i <= $nb_caract; $i++){
 

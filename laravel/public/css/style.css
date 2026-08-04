@@ -416,7 +416,8 @@ tr:nth-child(even) { background-color: var(--blue-gray800); }
 select,
 select::picker(select) {
 	appearance: base-select;
-
+    background-color: azure;
+    color:black;
 }
 
 

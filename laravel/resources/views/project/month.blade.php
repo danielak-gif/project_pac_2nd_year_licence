@@ -87,8 +87,14 @@
 </head>
 <body class="thisbody">
 
-    <h1>Données du fichier CSV</h1>
+    <h1>Données du fichier CSV {{  isset($mois_actuel) ? '- Mois '.$mois_actuel  : ""}}</h1>
 
+    @if (isset($error))
+        <div style="color:red; background-color: #ffe6e6; padding: 10px;">
+            {{$error }}
+        </div>
+    @endif
+    
     <div class="table-container">
         @if(!empty($rows) && count($rows) > 0)
             <table>

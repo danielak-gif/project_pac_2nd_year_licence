@@ -1,0 +1,101 @@
+,numero_escale,numero_IMO,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,id_ligne_originale,densite_48h
+0,ESC-2026-00075,IMO9993746,Vraquier,13462.36,Singapour,Vrac liquide,SAGA Bénin,Quai Sud 2,2026-01-08 02:01:00,2,1,2026,2,74,0.0
+1,ESC-2026-00082,IMO9189982,Vraquier,38793.77,Togo,Clinker,SAGA Bénin,Quai Nord 1,2026-01-08 04:18:00,4,1,2026,2,81,1.0
+2,ESC-2026-00054,IMO9094438,Chimiquier,4921.09,Antigua-et-Barbuda,Coton,Bolloré Transport & Logistics,Quai Nord 2,2026-01-08 07:25:00,7,1,2026,2,53,2.0
+3,ESC-2026-00019,IMO9135751,Vraquier,41588.65,Nigeria,Coton,GETMA Bénin,Quai Nord 1,2026-01-08 10:12:00,10,1,2026,2,18,3.0
+4,ESC-2026-00060,IMO9140842,Pétrolier,7499.21,Îles Marshall,Céréales,SAGA Bénin,Terminal pétrolier,2026-01-08 10:33:00,10,1,2026,2,59,4.0
+5,ESC-2026-00050,IMO9667689,Vraquier,42267.59,Îles Marshall,Marchandise diverse,Maersk Bénin,Terminal pétrolier,2026-01-08 15:03:00,15,1,2026,2,49,5.0
+6,ESC-2026-00031,IMO9649011,Roulier (Ro-Ro),4396.4,Nigeria,Céréales,GETMA Bénin,Quai Sud 3,2026-01-08 20:41:00,20,1,2026,2,30,6.0
+7,ESC-2026-00014,IMO9482233,Porte-conteneurs,41088.91,Antigua-et-Barbuda,Bois,CMA CGM Bénin,Terminal à conteneurs,2026-01-08 20:51:00,20,1,2026,2,13,7.0
+8,ESC-2026-00068,IMO9354970,Porte-conteneurs,3988.02,Chypre,Céréales,Bolloré Transport & Logistics,Quai Sud 2,2026-01-08 22:05:00,22,1,2026,2,67,8.0
+9,ESC-2026-00057,IMO9736155,Porte-conteneurs,14120.15,Antigua-et-Barbuda,Vrac solide,MSC Bénin,Quai Sud 3,2026-01-08 22:08:00,22,1,2026,2,56,9.0
+10,ESC-2026-00042,IMO9439127,Porte-conteneurs,4969.37,Nigeria,Vrac liquide,SDV Bénin,Quai Sud 3,2026-01-08 22:24:00,22,1,2026,2,41,10.0
+11,ESC-2026-00058,IMO9435825,Porte-conteneurs,24946.75,Bénin,Bois,Bolloré Transport & Logistics,Quai Sud 1,2026-01-08 22:36:00,22,1,2026,2,57,11.0
+12,ESC-2026-00012,IMO9080420,Porte-conteneurs,37181.93,Bahamas,Véhicules,Bolloré Transport & Logistics,Terminal vraquier,2026-02-08 07:27:00,7,2,2026,6,11,0.0
+13,ESC-2026-00018,IMO9681455,Pétrolier,6974.89,Îles Marshall,Coton,Bolloré Transport & Logistics,Terminal vraquier,2026-02-08 08:23:00,8,2,2026,6,17,1.0
+14,ESC-2026-00088,IMO9126427,Porte-conteneurs,30349.94,Antigua-et-Barbuda,Vrac liquide,SOBEMAP,Quai Sud 2,2026-02-08 08:32:00,8,2,2026,6,87,2.0
+15,ESC-2026-00097,IMO9055537,Roulier (Ro-Ro),10479.36,Hong Kong,Vrac solide,GETMA Bénin,Terminal vraquier,2026-02-08 11:21:00,11,2,2026,6,96,3.0
+16,ESC-2026-00055,IMO9110262,Vraquier,1015.16,Bahamas,Marchandise diverse,CMA CGM Bénin,Terminal vraquier,2026-02-08 13:09:00,13,2,2026,6,54,4.0
+17,ESC-2026-00062,IMO9537640,Porte-conteneurs,43305.13,Togo,Conteneurs,MSC Bénin,Quai Nord 1,2026-02-08 14:41:00,14,2,2026,6,61,5.0
+18,ESC-2026-00020,IMO9987023,Roulier (Ro-Ro),38252.55,Antigua-et-Barbuda,Coton,SDTP,Quai Sud 3,2026-02-08 15:41:00,15,2,2026,6,19,6.0
+19,ESC-2026-00086,IMO9347570,Cargo général,13597.58,Nigeria,Coton,GETMA Bénin,Terminal pétrolier,2026-02-08 16:24:00,16,2,2026,6,85,7.0
+20,ESC-2026-00025,IMO9116859,Porte-conteneurs,36135.9,Singapour,Produits pétroliers,SDTP,Terminal pétrolier,2026-02-08 18:03:00,18,2,2026,6,24,8.0
+21,ESC-2026-00100,IMO9940941,Navire de pêche,8637.28,Malte,Céréales,CMA CGM Bénin,Quai Nord 2,2026-02-08 20:10:00,20,2,2026,6,99,9.0
+22,ESC-2026-00099,IMO9557253,Porte-conteneurs,27254.94,Bahamas,Produits pétroliers,SOBEMAP,Quai Sud 1,2026-02-08 23:20:00,23,2,2026,6,98,10.0
+23,ESC-2026-00083,IMO9792087,Porte-conteneurs,35529.52,Antigua-et-Barbuda,Céréales,CMA CGM Bénin,Quai Sud 2,2026-02-08 23:35:00,23,2,2026,6,82,11.0
+24,ESC-2026-00043,IMO9883550,Cargo général,5939.75,Bénin,Véhicules,SDTP,Quai Sud 2,2026-03-08 01:11:00,1,3,2026,10,42,0.0
+25,ESC-2026-00090,IMO9721323,Roulier (Ro-Ro),1552.94,Nigeria,Vrac liquide,SAGA Bénin,Môle B,2026-03-08 07:15:00,7,3,2026,10,89,1.0
+26,ESC-2026-00061,IMO9184937,Porte-conteneurs,29631.48,Bahamas,Véhicules,Necotrans Bénin,Terminal pétrolier,2026-03-08 07:44:00,7,3,2026,10,60,2.0
+27,ESC-2026-00098,IMO9654267,Vraquier,35637.32,Bénin,Bois,SDTP,Quai Sud 1,2026-03-08 08:57:00,8,3,2026,10,97,3.0
+28,ESC-2026-00045,IMO9306496,Roulier (Ro-Ro),1121.93,Bahamas,Clinker,SDV Bénin,Quai Sud 2,2026-03-08 13:40:00,13,3,2026,10,44,4.0
+29,ESC-2026-00059,IMO9191710,Porte-conteneurs,8611.05,Singapour,Coton,Bolloré Transport & Logistics,Quai Sud 3,2026-03-08 14:26:00,14,3,2026,10,58,5.0
+30,ESC-2026-00070,IMO9939430,Pétrolier,30321.72,Singapour,Bois,SDV Bénin,Môle B,2026-03-08 16:34:00,16,3,2026,10,69,6.0
+31,ESC-2026-00029,IMO9654274,Porte-conteneurs,41555.75,Malte,Clinker,SDTP,Quai Sud 2,2026-03-08 17:06:00,17,3,2026,10,28,7.0
+32,ESC-2026-00003,IMO9912957,Roulier (Ro-Ro),23937.07,Hong Kong,Céréales,CMA CGM Bénin,Quai Sud 2,2026-03-08 17:14:00,17,3,2026,10,2,8.0
+33,ESC-2026-00013,IMO9828523,Porte-conteneurs,7277.66,Panama,Vrac solide,Necotrans Bénin,Quai Sud 3,2026-03-08 17:34:00,17,3,2026,10,12,9.0
+34,ESC-2026-00039,IMO9908332,Cargo général,38191.04,Bahamas,Marchandise diverse,SDV Bénin,Môle B,2026-03-08 18:30:00,18,3,2026,10,38,10.0
+35,ESC-2026-00010,IMO9729314,Roulier (Ro-Ro),23371.68,Bahamas,Clinker,SOBEMAP,Quai Nord 2,2026-03-08 23:40:00,23,3,2026,10,9,11.0
+36,ESC-2026-00032,IMO9766909,Porte-conteneurs,25258.45,Singapour,Conteneurs,MSC Bénin,Quai Sud 1,2026-03-08 23:52:00,23,3,2026,10,31,12.0
+37,ESC-2026-00021,IMO9203263,Roulier (Ro-Ro),6873.25,Libéria,Véhicules,Necotrans Bénin,Môle A,2026-04-08 00:58:00,0,4,2026,15,20,0.0
+38,ESC-2026-00092,IMO9781783,Porte-conteneurs,35786.72,Chypre,Marchandise diverse,SOBEMAP,Quai Sud 3,2026-04-08 02:46:00,2,4,2026,15,91,1.0
+39,ESC-2026-00093,IMO9373506,Porte-conteneurs,34976.72,Togo,Coton,Bolloré Transport & Logistics,Quai Sud 1,2026-04-08 06:34:00,6,4,2026,15,92,2.0
+40,ESC-2026-00076,IMO9900350,Vraquier,34491.91,Antigua-et-Barbuda,Vrac solide,SDTP,Quai Sud 1,2026-04-08 06:40:00,6,4,2026,15,75,3.0
+41,ESC-2026-00040,IMO9775950,Vraquier,32557.02,Îles Marshall,Vrac liquide,CMA CGM Bénin,Terminal à conteneurs,2026-07-25 12:57:00,12,7,2026,30,39,0.0
+42,ESC-2026-00004,IMO9800587,Chimiquier,39841.13,Nigeria,Véhicules,MSC Bénin,Quai Nord 1,2026-07-25 13:24:00,13,7,2026,30,3,1.0
+43,ESC-2026-00024,IMO9648295,Porte-conteneurs,16320.97,Antigua-et-Barbuda,Vrac liquide,Bolloré Transport & Logistics,Quai Sud 2,2026-07-25 14:52:00,14,7,2026,30,23,2.0
+44,ESC-2026-00069,IMO9935399,Porte-conteneurs,13902.4,Libéria,Produits pétroliers,Necotrans Bénin,Terminal à conteneurs,2026-07-25 21:29:00,21,7,2026,30,68,3.0
+45,ESC-2026-00065,IMO9980461,Vraquier,42276.0,Nigeria,Clinker,Necotrans Bénin,Terminal pétrolier,2026-07-25 22:08:00,22,7,2026,30,64,4.0
+46,ESC-2026-00074,IMO9705862,Vraquier,35674.31,Togo,Clinker,Bolloré Transport & Logistics,Quai Sud 2,2026-07-26 02:06:00,2,7,2026,30,73,5.0
+47,ESC-2026-00007,IMO9263971,Porte-conteneurs,12549.5,Bénin,Produits pétroliers,SAGA Bénin,Terminal vraquier,2026-07-26 07:57:00,7,7,2026,30,6,6.0
+48,ESC-2026-00094,IMO9663156,Pétrolier,39304.37,Îles Marshall,Véhicules,Maersk Bénin,Môle A,2026-07-26 08:14:00,8,7,2026,30,93,7.0
+49,ESC-2026-00041,IMO9926312,Roulier (Ro-Ro),34963.68,Îles Marshall,Produits pétroliers,MSC Bénin,Quai Nord 2,2026-07-26 10:13:00,10,7,2026,30,40,8.0
+50,ESC-2026-00071,IMO9074431,Roulier (Ro-Ro),4031.37,Togo,Marchandise diverse,Maersk Bénin,Quai Sud 1,2026-07-26 13:55:00,13,7,2026,30,70,9.0
+51,ESC-2026-00048,IMO9001677,Porte-conteneurs,8767.62,Malte,Coton,GETMA Bénin,Terminal vraquier,2026-07-26 17:40:00,17,7,2026,30,47,10.0
+52,ESC-2026-00079,IMO9123544,Porte-conteneurs,30955.59,Singapour,Céréales,GETMA Bénin,Terminal pétrolier,2026-07-26 22:04:00,22,7,2026,30,78,11.0
+53,ESC-2026-00011,IMO9059751,Vraquier,11854.23,Malte,Clinker,Necotrans Bénin,Môle B,2026-07-27 01:32:00,1,7,2026,31,10,12.0
+54,ESC-2026-00028,IMO9101183,Porte-conteneurs,44870.05,Libéria,Vrac liquide,SOBEMAP,Quai Nord 1,2026-07-27 06:31:00,6,7,2026,31,27,13.0
+55,ESC-2026-00017,IMO9326756,Chimiquier,17790.26,Bénin,Véhicules,Maersk Bénin,Quai Sud 2,2026-07-27 07:45:00,7,7,2026,31,16,14.0
+56,ESC-2026-00027,IMO9848887,Pétrolier,28242.44,Libéria,Véhicules,Bolloré Transport & Logistics,Quai Sud 3,2026-07-27 10:29:00,10,7,2026,31,26,15.0
+57,ESC-2026-00064,IMO9607061,Roulier (Ro-Ro),43164.15,Togo,Véhicules,GETMA Bénin,Quai Nord 1,2026-07-27 10:48:00,10,7,2026,31,63,16.0
+58,ESC-2026-00096,IMO9602983,Porte-conteneurs,4389.01,Panama,Produits pétroliers,GETMA Bénin,Quai Nord 2,2026-07-27 11:51:00,11,7,2026,31,95,17.0
+59,ESC-2026-00089,IMO9347167,Porte-conteneurs,2263.49,Chypre,Céréales,Bolloré Transport & Logistics,Terminal pétrolier,2026-07-27 12:03:00,12,7,2026,31,88,18.0
+60,ESC-2026-00087,IMO9443346,Roulier (Ro-Ro),14564.02,Togo,Conteneurs,GETMA Bénin,Terminal à conteneurs,2026-07-27 14:34:00,14,7,2026,31,86,17.0
+61,ESC-2026-00047,IMO9140573,Porte-conteneurs,39225.7,Togo,Marchandise diverse,CMA CGM Bénin,Quai Nord 2,2026-07-27 15:26:00,15,7,2026,31,46,17.0
+62,ESC-2026-00030,IMO9981022,Porte-conteneurs,23499.76,Singapour,Coton,SAGA Bénin,Quai Sud 1,2026-07-27 16:32:00,16,7,2026,31,29,18.0
+63,ESC-2026-00046,IMO9793954,Pétrolier,35195.51,Îles Marshall,Clinker,CMA CGM Bénin,Terminal vraquier,2026-07-27 18:40:00,18,7,2026,31,45,19.0
+64,ESC-2026-00006,IMO9388575,Porte-conteneurs,9947.07,Antigua-et-Barbuda,Céréales,Necotrans Bénin,Môle A,2026-07-27 22:20:00,22,7,2026,31,5,18.0
+65,ESC-2026-00063,IMO9010618,Pétrolier,5864.48,Togo,Coton,Bolloré Transport & Logistics,Terminal vraquier,2026-07-27 22:37:00,22,7,2026,31,62,19.0
+66,ESC-2026-00036,IMO9357716,Roulier (Ro-Ro),23445.98,Antigua-et-Barbuda,Bois,GETMA Bénin,Quai Sud 1,2026-07-28 01:01:00,1,7,2026,31,35,20.0
+67,ESC-2026-00073,IMO9562548,Porte-conteneurs,26786.29,Nigeria,Produits pétroliers,SAGA Bénin,Quai Sud 1,2026-07-28 05:02:00,5,7,2026,31,72,20.0
+68,ESC-2026-00037,IMO9206736,Porte-conteneurs,28034.2,Libéria,Vrac liquide,SDV Bénin,Môle A,2026-07-28 06:58:00,6,7,2026,31,36,21.0
+69,ESC-2026-00016,IMO9302341,Porte-conteneurs,16254.47,Nigeria,Clinker,SDV Bénin,Terminal pétrolier,2026-07-28 07:46:00,7,7,2026,31,15,22.0
+70,ESC-2026-00091,IMO9581226,Porte-conteneurs,42585.64,Togo,Conteneurs,SAGA Bénin,Môle A,2026-07-28 13:13:00,13,7,2026,31,90,20.0
+71,ESC-2026-00052,IMO9482808,Porte-conteneurs,42562.75,Chypre,Vrac liquide,SOBEMAP,Môle A,2026-07-28 13:15:00,13,7,2026,31,51,21.0
+72,ESC-2026-00033,IMO9808556,Porte-conteneurs,16369.2,Nigeria,Véhicules,SDV Bénin,Môle A,2026-07-28 15:22:00,15,7,2026,31,32,21.0
+73,ESC-2026-00001,IMO9409933,Pétrolier,3967.1,Malte,Produits pétroliers,Necotrans Bénin,Terminal à conteneurs,2026-07-28 17:14:00,17,7,2026,31,0,22.0
+74,ESC-2026-00085,IMO9075041,Porte-conteneurs,42311.04,Îles Marshall,Produits pétroliers,SAGA Bénin,Quai Sud 1,2026-07-28 22:05:00,22,7,2026,31,84,21.0
+75,ESC-2026-00051,IMO9706451,Porte-conteneurs,30461.6,Libéria,Vrac liquide,MSC Bénin,Quai Sud 2,2026-07-28 22:16:00,22,7,2026,31,50,22.0
+76,ESC-2026-00022,IMO9902523,Porte-conteneurs,3944.12,Togo,Produits pétroliers,SDV Bénin,Quai Sud 2,2026-07-29 05:30:00,5,7,2026,31,21,22.0
+77,ESC-2026-00067,IMO9307923,Vraquier,37663.21,Bénin,Vrac liquide,CMA CGM Bénin,Quai Nord 1,2026-07-29 07:49:00,7,7,2026,31,66,21.0
+78,ESC-2026-00066,IMO9158228,Vraquier,25184.12,Îles Marshall,Coton,SAGA Bénin,Môle A,2026-07-29 08:20:00,8,7,2026,31,65,22.0
+79,ESC-2026-00015,IMO9328673,Porte-conteneurs,17229.88,Hong Kong,Coton,GETMA Bénin,Môle B,2026-07-29 08:58:00,8,7,2026,31,14,23.0
+80,ESC-2026-00080,IMO9670426,Navire de pêche,39288.74,Hong Kong,Vrac liquide,Bolloré Transport & Logistics,Quai Sud 1,2026-07-29 09:57:00,9,7,2026,31,79,24.0
+81,ESC-2026-00002,IMO9756922,Remorqueur,11521.38,Îles Marshall,Coton,CMA CGM Bénin,Môle B,2026-07-29 12:21:00,12,7,2026,31,1,21.0
+82,ESC-2026-00049,IMO9460132,Chimiquier,6997.46,Bahamas,Marchandise diverse,CMA CGM Bénin,Quai Nord 2,2026-07-29 16:57:00,16,7,2026,31,48,19.0
+83,ESC-2026-00038,IMO9235931,Pétrolier,23592.43,Bahamas,Bois,CMA CGM Bénin,Quai Sud 1,2026-07-29 17:01:00,17,7,2026,31,37,20.0
+84,ESC-2026-00005,IMO9610060,Porte-conteneurs,23521.83,Bénin,Marchandise diverse,Maersk Bénin,Quai Sud 2,2026-07-30 02:03:00,2,7,2026,31,4,17.0
+85,ESC-2026-00008,IMO9250470,Roulier (Ro-Ro),21772.86,Nigeria,Vrac solide,GETMA Bénin,Quai Sud 2,2026-07-30 03:05:00,3,7,2026,31,7,18.0
+86,ESC-2026-00035,IMO9575465,Porte-conteneurs,36960.13,Panama,Produits pétroliers,CMA CGM Bénin,Môle A,2026-07-30 06:51:00,6,7,2026,31,34,18.0
+87,ESC-2026-00078,IMO9597096,Porte-conteneurs,21282.86,Hong Kong,Véhicules,Bolloré Transport & Logistics,Quai Nord 1,2026-07-30 11:44:00,11,7,2026,31,77,17.0
+88,ESC-2026-00023,IMO9129486,Porte-conteneurs,7016.13,Bahamas,Produits pétroliers,CMA CGM Bénin,Quai Sud 3,2026-07-30 12:07:00,12,7,2026,31,22,18.0
+89,ESC-2026-00095,IMO9794012,Navire de pêche,30395.01,Nigeria,Marchandise diverse,SDTP,Quai Sud 1,2026-07-30 12:51:00,12,7,2026,31,94,19.0
+90,ESC-2026-00044,IMO9787043,Vraquier,19313.82,Nigeria,Coton,GETMA Bénin,Quai Nord 1,2026-07-30 18:28:00,18,7,2026,31,43,16.0
+91,ESC-2026-00081,IMO9781281,Porte-conteneurs,42069.11,Bénin,Véhicules,Bolloré Transport & Logistics,Quai Sud 2,2026-07-30 23:58:00,23,7,2026,31,80,15.0
+92,ESC-2026-00009,IMO9293161,Porte-conteneurs,12755.07,Nigeria,Coton,Maersk Bénin,Môle A,2026-07-31 00:50:00,0,7,2026,31,8,16.0
+93,ESC-2026-00077,IMO9514389,Roulier (Ro-Ro),10384.08,Chypre,Produits pétroliers,SAGA Bénin,Terminal vraquier,2026-07-31 01:59:00,1,7,2026,31,76,17.0
+94,ESC-2026-00084,IMO9067276,Porte-conteneurs,16534.98,Bahamas,Produits pétroliers,SDTP,Quai Nord 2,2026-07-31 06:34:00,6,7,2026,31,83,17.0
+95,ESC-2026-00026,IMO9445407,Porte-conteneurs,2624.9,Bahamas,Céréales,SOBEMAP,Quai Sud 2,2026-07-31 07:53:00,7,7,2026,31,25,17.0
+96,ESC-2026-00072,IMO9165631,Cargo général,10336.65,Togo,Coton,CMA CGM Bénin,Quai Sud 1,2026-07-31 09:06:00,9,7,2026,31,71,16.0
+97,ESC-2026-00053,IMO9302733,Roulier (Ro-Ro),33290.36,Libéria,Marchandise diverse,SDV Bénin,Quai Sud 3,2026-07-31 16:34:00,16,7,2026,31,52,15.0
+98,ESC-2026-00034,IMO9142433,Pétrolier,4563.29,Togo,Vrac liquide,SAGA Bénin,Quai Sud 3,2026-07-31 19:36:00,19,7,2026,31,33,14.0
+99,ESC-2026-00056,IMO9917857,Porte-conteneurs,35360.43,Libéria,Marchandise diverse,GETMA Bénin,Quai Sud 1,2026-07-31 23:49:00,23,7,2026,31,55,15.0

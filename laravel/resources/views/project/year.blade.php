@@ -28,6 +28,9 @@
                 <button type="submit" class="wh-cl submit-televerser">CONFIRMER</button>
             </form>
 
+            <div style="display: flex; align-items: center; justify-content: center; flex-direction: column; margin: 20px;"> 
+                <p>Info</p>
+                <p>Votre fichier doit au moins contenir des noms de colonnes : "numero_IMO", "nom_navire",  "type_navire", "volume_marchandise",  "nationalite_pavillon", "type_cargaison", "agent_maritime",  "poste_a_quai_prevu", "poste_a_quai_reel", "date_arrivee_rade", "date_depart_rade", "temps_attente_rade"</p></div>
             <div id="textmapping" name="textmapping"></div>
             {{--  les correspondances --}}
             <div id ="CAS1" style="margin-bottom: 120px;">

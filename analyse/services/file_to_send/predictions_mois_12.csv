@@ -1,0 +1,9 @@
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
+1,92,ESC_2026_084,NAVIRE_NAVIRE_FRIGORIFIQUE_84,Navire frigorifique,24787,Chine,Marchandises diverses,AGL Benin,P02,2026-12-10 12:00:00,12,12,2026,50,0.0,17.87,Normal
+2,93,ESC_2026_060,NAVIRE_REMORQUEUR_60,Remorqueur,1795,France,Vehicules,GETMA,P08,2026-12-11 12:00:00,12,12,2026,50,1.0,10.49,Fluidifié
+3,94,ESC_2026_036,NAVIRE_CARGO_GÉNÉRAL_36,Cargo général,14410,France,Vrac liquide,SOCOPAO,P06,2026-12-12 12:00:00,12,12,2026,50,2.0,16.16,Normal
+4,95,ESC_2026_012,NAVIRE_NAVIRE_FRIGORIFIQUE_12,Navire frigorifique,27839,Chine,Vrac liquide,SOCOPAO,P04,2026-12-13 12:00:00,12,12,2026,50,2.0,19.13,Normal
+5,96,ESC_2026_096,NAVIRE_REMORQUEUR_96,Remorqueur,28944,Panama,Marchandises diverses,MAERSK Benin,P02,2026-12-22 00:00:00,0,12,2026,52,0.0,18.18,Normal
+6,97,ESC_2026_072,NAVIRE_CARGO_GÉNÉRAL_72,Cargo général,18366,France,Vrac solide,MSC Benin,P08,2026-12-23 00:00:00,0,12,2026,52,1.0,17.07,Normal
+7,98,ESC_2026_048,NAVIRE_NAVIRE_FRIGORIFIQUE_48,Navire frigorifique,30812,Liberia,Vrac solide,MSC Benin,P07,2026-12-24 00:00:00,0,12,2026,52,2.0,19.89,Normal
+8,99,ESC_2026_024,NAVIRE_REMORQUEUR_24,Remorqueur,29052,Liberia,Vrac liquide,SOCOPAO,P03,2026-12-25 00:00:00,0,12,2026,52,2.0,18.41,Normal

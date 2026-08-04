@@ -1,0 +1,9 @@
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
+1,84,ESC_2026_083,NAVIRE_NAVIRE_DE_PÊCHE_83,Navire de pêche,28407,Marshall Islands,Vehicules,GETMA,P06,2026-11-09 09:00:00,9,11,2026,46,0.0,17.71,Normal
+2,85,ESC_2026_059,NAVIRE_PÉTROLIER_59,Pétrolier,20730,Togo,Conteneurs,GETMA,P01,2026-11-10 09:00:00,9,11,2026,46,1.0,24.77,Normal
+3,86,ESC_2026_035,NAVIRE_VRAQUIER_35,Vraquier,29498,Bénin,Marchandises diverses,AGL Benin,P01,2026-11-11 09:00:00,9,11,2026,46,2.0,26.14,Normal
+4,87,ESC_2026_011,NAVIRE_NAVIRE_DE_PÊCHE_11,Navire de pêche,5297,Marshall Islands,Marchandises diverses,GETMA,P07,2026-11-12 09:00:00,9,11,2026,46,2.0,11.55,Fluidifié
+5,88,ESC_2026_095,NAVIRE_PÉTROLIER_95,Pétrolier,21445,Togo,Vrac solide,MAERSK Benin,P06,2026-11-21 21:00:00,21,11,2026,47,0.0,24.71,Normal
+6,89,ESC_2026_071,NAVIRE_VRAQUIER_71,Vraquier,9400,Bénin,Vrac liquide,MAERSK Benin,P01,2026-11-22 21:00:00,21,11,2026,47,1.0,20.56,Normal
+7,90,ESC_2026_047,NAVIRE_NAVIRE_DE_PÊCHE_47,Navire de pêche,23360,Togo,Vrac liquide,GETMA,P04,2026-11-23 21:00:00,21,11,2026,48,2.0,16.8,Normal
+8,91,ESC_2026_023,NAVIRE_PÉTROLIER_23,Pétrolier,20775,Bénin,Vehicules,MSC Benin,P04,2026-11-24 21:00:00,21,11,2026,48,2.0,24.58,Normal
