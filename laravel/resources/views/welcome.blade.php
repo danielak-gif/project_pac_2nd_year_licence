@@ -8,6 +8,7 @@
             <img src="{{ asset('images/prediction_slider.svg') }}" alt="Image d'accueil" class="theimage">
         </div>
 
+        @auth
         <!-- LES 3 blocs -->
         <div class="stats-grid">
             <!--Bloc 1 : Nombre d'escales -->
@@ -18,7 +19,7 @@
                     </svg>
                 </div>
                 <div class="stat-content">
-                    <h3 class="counter" data-target="19998">0</h3>
+                    <h3 class="counter" data-target="15998">0</h3>
                     <p>Escales analysées</p>
                 </div>
             </div>
@@ -50,6 +51,7 @@
                 </div>
             </div>
         </div>
+        @endauth
     </section>
     <script>
         document.addEventListener('DOMContentLoaded', () => {

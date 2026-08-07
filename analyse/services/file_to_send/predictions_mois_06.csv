@@ -1,9 +1,9 @@
-ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
-1,44,ESC_2026_078,NAVIRE_REMORQUEUR_78,Remorqueur,29598,France,Marchandises diverses,MSC Benin,P07,2026-06-04 18:00:00,18,6,2026,23,0.0,17.83,Normal
-2,45,ESC_2026_054,NAVIRE_CARGO_GÉNÉRAL_54,Cargo général,39835,Chine,Conteneurs,SOCOPAO,P03,2026-06-05 18:00:00,18,6,2026,23,1.0,22.76,Normal
-3,46,ESC_2026_030,NAVIRE_NAVIRE_FRIGORIFIQUE_30,Navire frigorifique,34244,Marshall Islands,Vehicules,MSC Benin,P03,2026-06-06 18:00:00,18,6,2026,23,2.0,20.49,Normal
-4,47,ESC_2026_006,NAVIRE_REMORQUEUR_6,Remorqueur,13814,Liberia,Vrac solide,GETMA,P04,2026-06-07 18:00:00,18,6,2026,23,2.0,13.73,Normal
-5,48,ESC_2026_090,NAVIRE_CARGO_GÉNÉRAL_90,Cargo général,43014,Chine,Vehicules,AGL Benin,P07,2026-06-16 06:00:00,6,6,2026,25,0.0,23.5,Normal
-6,49,ESC_2026_066,NAVIRE_NAVIRE_FRIGORIFIQUE_66,Navire frigorifique,32787,Liberia,Marchandises diverses,MSC Benin,P08,2026-06-17 06:00:00,6,6,2026,25,1.0,20.04,Normal
-7,50,ESC_2026_042,NAVIRE_REMORQUEUR_42,Remorqueur,19085,Chine,Vehicules,SOCOPAO,P01,2026-06-18 06:00:00,6,6,2026,25,2.0,15.23,Normal
-8,51,ESC_2026_018,NAVIRE_CARGO_GÉNÉRAL_18,Cargo général,24878,Bénin,Vehicules,AGL Benin,P01,2026-06-19 06:00:00,6,6,2026,25,2.0,18.72,Normal
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,DUREE_ATTENTE_ARRONDIE,TEMPS_HABITUEL,STATUT_ATTENTE,TEMPS_MAX_HISTORIQUE,TAUX_UTILISATION_MAX,NIVEAU_RISQUE,ALERTE_ATTENTE
+1,44,ESC_2026_078,NAVIRE_REMORQUEUR_78,Remorqueur,29598,France,Marchandises diverses,MSC Benin,P07,2026-06-04 18:00:00,18,6,2026,23,17.83,22.83,Normal,41.65,42.8,Faible,Sitution normale
+2,45,ESC_2026_054,NAVIRE_CARGO_GÉNÉRAL_54,Cargo général,39835,Chine,Conteneurs,SOCOPAO,P03,2026-06-05 18:00:00,18,6,2026,23,22.64,24.42,Normal,46.82,48.4,Faible,Sitution normale
+3,46,ESC_2026_030,NAVIRE_NAVIRE_FRIGORIFIQUE_30,Navire frigorifique,34244,Marshall Islands,Vehicules,MSC Benin,P03,2026-06-06 18:00:00,18,6,2026,23,20.25,23.44,Normal,42.7,47.4,Faible,Sitution normale
+4,47,ESC_2026_006,NAVIRE_REMORQUEUR_6,Remorqueur,13814,Liberia,Vrac solide,GETMA,P04,2026-06-07 18:00:00,18,6,2026,23,13.5,22.83,Normal,41.65,32.4,Faible,Sitution normale
+5,48,ESC_2026_090,NAVIRE_CARGO_GÉNÉRAL_90,Cargo général,43014,Chine,Vehicules,AGL Benin,P07,2026-06-16 06:00:00,6,6,2026,25,23.5,24.42,Normal,46.82,50.2,Faible,Sitution normale
+6,49,ESC_2026_066,NAVIRE_NAVIRE_FRIGORIFIQUE_66,Navire frigorifique,32787,Liberia,Marchandises diverses,MSC Benin,P08,2026-06-17 06:00:00,6,6,2026,25,19.92,23.44,Normal,42.7,46.7,Faible,Sitution normale
+7,50,ESC_2026_042,NAVIRE_REMORQUEUR_42,Remorqueur,19085,Chine,Vehicules,SOCOPAO,P01,2026-06-18 06:00:00,6,6,2026,25,14.99,22.83,Normal,41.65,36.0,Faible,Sitution normale
+8,51,ESC_2026_018,NAVIRE_CARGO_GÉNÉRAL_18,Cargo général,24878,Bénin,Vehicules,AGL Benin,P01,2026-06-19 06:00:00,6,6,2026,25,18.48,24.42,Normal,46.82,39.5,Faible,Sitution normale

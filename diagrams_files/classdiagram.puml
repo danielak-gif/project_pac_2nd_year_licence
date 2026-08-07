@@ -22,7 +22,6 @@
         -emailpro: String
         -password : String
         -login : String
-        -role : TypeUtilisateur
         + creerCompte() : Boolean
         + modifierCompte() : Boolean
         +supprimerCompte() : Boolean

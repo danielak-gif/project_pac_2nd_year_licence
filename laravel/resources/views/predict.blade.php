@@ -1,5 +1,5 @@
 <x-app-layout>
-    <div class="flex column_ctn">
+    <div class="flex column_ctn mCenter">
         @can('create-export-project')
         <form action="{{ route('newproject') }}" method="POST" class="new_project text-center" >
             @csrf
@@ -39,15 +39,17 @@
         @endcan
 
         @can('view-prediction')
-        <form action="{{ route('monthproject') }}" method="POST" class="new_project" >
+        <form action="{{ route('newproject') }}" method="POST" class="new_project" >
             @csrf
             <br>
             <span class="consult_old_lbl flex">
                 <label for="consult" class="title1-desktop ">CONSULTER LES PROJETS PRECEDENTS</label>
             </span> 
             <br><br>
+            <input type="hidden" name="voir" value="voir">
             <div class="text-center">
                 <button type="submit" class="btn2" name="consult">CLIQUEZ ICI</button>
+
             </div>
         </form>
         @endcan

@@ -1,9 +1,9 @@
-ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
-1,36,ESC_2026_077,NAVIRE_PÉTROLIER_77,Pétrolier,23499,Bénin,Marchandises diverses,AGL Benin,P04,2026-05-03 15:00:00,15,5,2026,18,0.0,24.93,Normal
-2,37,ESC_2026_053,NAVIRE_VRAQUIER_53,Vraquier,12476,Bénin,Marchandises diverses,AGL Benin,P05,2026-05-04 15:00:00,15,5,2026,19,1.0,21.07,Normal
-3,38,ESC_2026_029,NAVIRE_NAVIRE_DE_PÊCHE_29,Navire de pêche,23377,France,Vehicules,AGL Benin,P07,2026-05-05 15:00:00,15,5,2026,19,2.0,16.32,Normal
-4,39,ESC_2026_005,NAVIRE_PÉTROLIER_5,Pétrolier,28169,Panama,Vehicules,GETMA,P01,2026-05-06 15:00:00,15,5,2026,19,2.0,26.67,Normal
-5,40,ESC_2026_089,NAVIRE_VRAQUIER_89,Vraquier,25165,Bénin,Vehicules,AGL Benin,P01,2026-05-15 03:00:00,3,5,2026,20,0.0,24.54,Normal
-6,41,ESC_2026_065,NAVIRE_NAVIRE_DE_PÊCHE_65,Navire de pêche,29384,Chine,Conteneurs,AGL Benin,P04,2026-05-16 03:00:00,3,5,2026,20,1.0,18.04,Normal
-7,42,ESC_2026_041,NAVIRE_PÉTROLIER_41,Pétrolier,44900,Liberia,Conteneurs,MAERSK Benin,P02,2026-05-17 03:00:00,3,5,2026,20,2.0,31.27,Normal
-8,43,ESC_2026_017,NAVIRE_VRAQUIER_17,Vraquier,37464,Panama,Conteneurs,GETMA,P04,2026-05-18 03:00:00,3,5,2026,21,2.0,28.5,Normal
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,DUREE_ATTENTE_ARRONDIE,TEMPS_HABITUEL,STATUT_ATTENTE,TEMPS_MAX_HISTORIQUE,TAUX_UTILISATION_MAX,NIVEAU_RISQUE,ALERTE_ATTENTE
+1,36,ESC_2026_077,NAVIRE_PÉTROLIER_77,Pétrolier,23499,Bénin,Marchandises diverses,AGL Benin,P04,2026-05-03 15:00:00,15,5,2026,18,24.93,31.3,Normal,52.09,47.9,Faible,Sitution normale
+2,37,ESC_2026_053,NAVIRE_VRAQUIER_53,Vraquier,12476,Bénin,Marchandises diverses,AGL Benin,P05,2026-05-04 15:00:00,15,5,2026,19,20.95,30.31,Normal,52.47,39.9,Faible,Sitution normale
+3,38,ESC_2026_029,NAVIRE_NAVIRE_DE_PÊCHE_29,Navire de pêche,23377,France,Vehicules,AGL Benin,P07,2026-05-05 15:00:00,15,5,2026,19,16.08,22.36,Normal,39.94,40.3,Faible,Sitution normale
+4,39,ESC_2026_005,NAVIRE_PÉTROLIER_5,Pétrolier,28169,Panama,Vehicules,GETMA,P01,2026-05-06 15:00:00,15,5,2026,19,26.44,31.3,Normal,52.09,50.8,Faible,Sitution normale
+5,40,ESC_2026_089,NAVIRE_VRAQUIER_89,Vraquier,25165,Bénin,Vehicules,AGL Benin,P01,2026-05-15 03:00:00,3,5,2026,20,24.54,30.31,Normal,52.47,46.8,Faible,Sitution normale
+6,41,ESC_2026_065,NAVIRE_NAVIRE_DE_PÊCHE_65,Navire de pêche,29384,Chine,Conteneurs,AGL Benin,P04,2026-05-16 03:00:00,3,5,2026,20,17.92,22.36,Normal,39.94,44.9,Faible,Sitution normale
+7,42,ESC_2026_041,NAVIRE_PÉTROLIER_41,Pétrolier,44900,Liberia,Conteneurs,MAERSK Benin,P02,2026-05-17 03:00:00,3,5,2026,20,31.03,31.3,Normal,52.09,59.6,Faible,Sitution normale
+8,43,ESC_2026_017,NAVIRE_VRAQUIER_17,Vraquier,37464,Panama,Conteneurs,GETMA,P04,2026-05-18 03:00:00,3,5,2026,21,28.26,30.31,Normal,52.47,53.9,Faible,Sitution normale

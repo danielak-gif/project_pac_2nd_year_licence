@@ -161,12 +161,12 @@ async def preprocessing(
         df = df.sort_values("date_arrivee_rade"). reset_index(drop=True)
 
 
-        densite_48h = "densite_48h"
-        df[densite_48h] = (
-        df.rolling("48h", on=Date_Arrivee_Rade, closed="left")[Numero_Escale]
-            .count()
-            .fillna(0)
-        )
+        # densite_48h = "densite_48h"
+        # df[densite_48h] = (
+        # df.rolling("48h", on=Date_Arrivee_Rade, closed="left")[Numero_Escale]
+        #     .count()
+        #     .fillna(0)
+        # )
 
         
 
@@ -183,7 +183,7 @@ async def preprocessing(
         df.to_csv(f'services/tmp/{content.filename}') 
 
         headers["filename_brut"] = f'{content.filename}'
-        headers[densite_48h] = "densite_48h"
+        # headers[densite_48h] = "densite_48h"
 
         with open("dict_mapping.json", "w") as map1 :
 
@@ -199,7 +199,7 @@ async def preprocessing(
 
 
 
-        df_to_encode = df[[Type_Navire,Nationalite_Pavillon,  Type_Cargaison, Agent_Maritime, Poste_A_Quai_Prevu, HEURE_arr_rade, MOIS_arr_rade, SEMAINE_arr_rade,Volume_Marchandise,densite_48h]]
+        df_to_encode = df[[Type_Navire,Nationalite_Pavillon,  Type_Cargaison, Agent_Maritime, Poste_A_Quai_Prevu, HEURE_arr_rade, MOIS_arr_rade, SEMAINE_arr_rade,Volume_Marchandise]]
 
         encoder = OneHotEncoder(sparse_output=False)
 

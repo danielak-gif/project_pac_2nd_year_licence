@@ -1,9 +1,9 @@
-ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,densite_48h,DUREE_ATTENTE_ARRONDIE,STATUT_ATTENTE
-1,76,ESC_2026_082,NAVIRE_CHIMIQUIER_82,Chimiquier,15372,Togo,Marchandises diverses,GETMA,P04,2026-10-08 06:00:00,6,10,2026,41,0.0,22.36,Normal
-2,77,ESC_2026_058,NAVIRE_PORTE-CONTENEURS_58,Porte-conteneurs,1222,France,Vrac solide,MAERSK Benin,P06,2026-10-09 06:00:00,6,10,2026,41,1.0,11.15,Fluidifié
-3,78,ESC_2026_034,NAVIRE_ROULIER_(RO-RO)_34,Roulier (Ro-Ro),40428,Chine,Conteneurs,SOCOPAO,P01,2026-10-10 06:00:00,6,10,2026,41,2.0,22.27,Normal
-4,79,ESC_2026_010,NAVIRE_CHIMIQUIER_10,Chimiquier,43487,Panama,Vrac solide,SOCOPAO,P02,2026-10-11 06:00:00,6,10,2026,41,2.0,30.49,Normal
-5,80,ESC_2026_094,NAVIRE_PORTE-CONTENEURS_94,Porte-conteneurs,1755,Panama,Vehicules,GETMA,P01,2026-10-20 18:00:00,18,10,2026,43,0.0,11.28,Fluidifié
-6,81,ESC_2026_070,NAVIRE_ROULIER_(RO-RO)_70,Roulier (Ro-Ro),43399,Bénin,Marchandises diverses,AGL Benin,P05,2026-10-21 18:00:00,18,10,2026,43,1.0,22.8,Normal
-7,82,ESC_2026_046,NAVIRE_CHIMIQUIER_46,Chimiquier,28875,Liberia,Conteneurs,SOCOPAO,P04,2026-10-22 18:00:00,18,10,2026,43,2.0,26.22,Normal
-8,83,ESC_2026_022,NAVIRE_PORTE-CONTENEURS_22,Porte-conteneurs,16772,Bénin,Marchandises diverses,SOCOPAO,P08,2026-10-23 18:00:00,18,10,2026,43,2.0,15.46,Normal
+ID,Unnamed: 0,numero_escale,nom_navire,type_navire,volume_marchandise,nationalite_pavillon,type_cargaison,agent_maritime,poste_a_quai_prevu,date_arrivee_rade,heure_arrivee_rade,mois_arr_rade,annee_arr_rade,semaine_arr_rade,DUREE_ATTENTE_ARRONDIE,TEMPS_HABITUEL,STATUT_ATTENTE,TEMPS_MAX_HISTORIQUE,TAUX_UTILISATION_MAX,NIVEAU_RISQUE,ALERTE_ATTENTE
+1,76,ESC_2026_082,NAVIRE_CHIMIQUIER_82,Chimiquier,15372,Togo,Marchandises diverses,GETMA,P04,2026-10-08 06:00:00,6,10,2026,41,22.36,30.3,Normal,51.63,43.3,Faible,Sitution normale
+2,77,ESC_2026_058,NAVIRE_PORTE-CONTENEURS_58,Porte-conteneurs,1222,France,Vrac solide,MAERSK Benin,P06,2026-10-09 06:00:00,6,10,2026,41,11.03,23.43,Fluidifié,46.56,23.7,Faible,Sitution normale
+3,78,ESC_2026_034,NAVIRE_ROULIER_(RO-RO)_34,Roulier (Ro-Ro),40428,Chine,Conteneurs,SOCOPAO,P01,2026-10-10 06:00:00,6,10,2026,41,22.03,23.59,Normal,44.9,49.1,Faible,Sitution normale
+4,79,ESC_2026_010,NAVIRE_CHIMIQUIER_10,Chimiquier,43487,Panama,Vrac solide,SOCOPAO,P02,2026-10-11 06:00:00,6,10,2026,41,30.26,30.3,Normal,51.63,58.6,Faible,Sitution normale
+5,80,ESC_2026_094,NAVIRE_PORTE-CONTENEURS_94,Porte-conteneurs,1755,Panama,Vehicules,GETMA,P01,2026-10-20 18:00:00,18,10,2026,43,11.28,23.43,Fluidifié,46.56,24.2,Faible,Sitution normale
+6,81,ESC_2026_070,NAVIRE_ROULIER_(RO-RO)_70,Roulier (Ro-Ro),43399,Bénin,Marchandises diverses,AGL Benin,P05,2026-10-21 18:00:00,18,10,2026,43,22.68,23.59,Normal,44.9,50.5,Faible,Sitution normale
+7,82,ESC_2026_046,NAVIRE_CHIMIQUIER_46,Chimiquier,28875,Liberia,Conteneurs,SOCOPAO,P04,2026-10-22 18:00:00,18,10,2026,43,25.98,30.3,Normal,51.63,50.3,Faible,Sitution normale
+8,83,ESC_2026_022,NAVIRE_PORTE-CONTENEURS_22,Porte-conteneurs,16772,Bénin,Marchandises diverses,SOCOPAO,P08,2026-10-23 18:00:00,18,10,2026,43,15.22,23.43,Normal,46.56,32.7,Faible,Sitution normale

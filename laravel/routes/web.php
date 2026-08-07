@@ -76,7 +76,9 @@ Route::middleware(['auth', 'can:view-prediction'])->group(function () {
 
     Route::get('/project', function() {
         return view('/project/index');
-    })->name('project.index'); 
+    })->name('project.index');
+    
+    Route::post('/project', [App\Http\Controllers\ProjectController::class, 'new_project'])->name('newproject');
 
     
 
@@ -86,6 +88,12 @@ Route::middleware(['auth', 'can:view-prediction'])->group(function () {
         return view('/components/prediction-sidebar');
     })->name('sidebar.index');
 
+});
+
+Route::middleware(['auth', 'can:view-model-performance'])->group(function () { 
+    Route::get('/info-model', function () {
+        return view('info-modele');
+    })->name('info-model.view');
 });
 
 

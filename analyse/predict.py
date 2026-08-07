@@ -120,6 +120,19 @@ async def predict():
         with open("stats_reference.json", "r", encoding="utf-8") as f_stats:
             stats_ref = json.load(f_stats)
 
+        def temps_habituel(row):
+            type_n = row.get(Type_Navire, "")
+            temps = row.get("RESULTAT_DUREE_ATTENTE", 0.0)
+            
+            stats = stats_ref.get(type_n, {})
+            return stats.get("moyenne", np.nan)
+
+        dataframe_final["TEMPS_HABITUEL"] = dataframe_final.apply(
+            temps_habituel,
+            axis=1
+        )
+
+
         def calculer_statut(row):
             z_score = 0.0
             type_n = row.get(Type_Navire, "")
@@ -143,6 +156,56 @@ async def predict():
         # Application du calcul sur DATAFRAME_FINAL
         dataframe_final["STATUT_ATTENTE"] = dataframe_final.apply(
             calculer_statut, axis=1
+        )
+
+        def recuperer_max_historique(row):
+            type_n = row.get(Type_Navire, "")
+            stats = stats_ref.get(type_n, {})
+            return stats.get("maximum", np.nan)
+
+        dataframe_final["TEMPS_MAX_HISTORIQUE"] = dataframe_final.apply(
+            recuperer_max_historique,
+            axis=1
+        )
+
+        dataframe_final["TAUX_UTILISATION_MAX"] = (
+            dataframe_final["DUREE_ATTENTE_ARRONDIE"]
+            / dataframe_final["TEMPS_MAX_HISTORIQUE"]
+            * 100
+        ).round(1)
+
+        def niveau_risque(taux):
+            if taux >=100 :
+                return "Dépassement historique"
+            elif taux >= 80 :
+                return "Très élévé"
+            elif taux >= 60:
+                return "Modéré"
+            else:
+                return "Faible"
+
+        dataframe_final["NIVEAU_RISQUE"] = dataframe_final["TAUX_UTILISATION_MAX"].apply(niveau_risque)
+
+        def evaluation_risque(row):
+
+            if row["STATUT_ATTENTE"] == "Anormalement Elevé" and row["NIVEAU_RISQUE"] in [
+                "Très élévé",
+                "Dépassement historique"
+            ]:
+                return "Alerte critique"
+
+            elif row["STATUT_ATTENTE"] == "Anormalement Elevé":
+                return "Surveillance"
+
+            elif row["NIVEAU_RISQUE"] == "Dépassement historique":
+                return "Dépassement exceptionnel"
+
+            else:
+                return "Sitution normale"
+
+        dataframe_final["ALERTE_ATTENTE"] = dataframe_final.apply(
+            evaluation_risque,
+            axis=1
         )
 
     except Exception as e:

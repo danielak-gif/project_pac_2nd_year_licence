@@ -9,15 +9,24 @@
             <!--   création des liens Accueil, Prédiction, Contact, Dashboard -->
             @auth
             <nav class="flex header-menu">
-                <li>
+                 <li>
                     <a href="/">Accueil</a>
                 </li>
+                @can('view-prediction') 
                 <li>
                     <a href="/predict">Prédiction</a>
                 </li>
+                @endcan
+                @can('manage-users')
                 <li>
                     <a href="/config-user">config User</a>
-                </li>          
+                </li>
+                @endcan
+                @can('view-model-performance')
+                <li>
+                    <a href="{{ route('info-model.view') }}">Info Modele</a>
+                </li>
+                @endcan      
             </nav>
             @endauth
             @guest
@@ -29,7 +38,7 @@
                     <a href="{{ route('auth.login') }}">Prédiction</a>
                 </li>
                 <li>
-                    <a href="">Contact</a>
+                    <a href="">Info Modele</a>
                 </li> 
             <div>
             @endguest

@@ -1,38 +1,47 @@
 {
     "Cargo général": {
         "moyenne": 24.42,
-        "ecart_type": 7.11
+        "ecart_type": 7.11,
+        "maximum": 46.82
     },
     "Chimiquier": {
         "moyenne": 30.3,
-        "ecart_type": 7.09
+        "ecart_type": 7.09,
+        "maximum": 51.63
     },
     "Navire de pêche": {
         "moyenne": 22.36,
-        "ecart_type": 6.58
+        "ecart_type": 6.58,
+        "maximum": 39.94
     },
     "Navire frigorifique": {
         "moyenne": 23.44,
-        "ecart_type": 7.45
+        "ecart_type": 7.45,
+        "maximum": 42.7
     },
     "Porte-conteneurs": {
         "moyenne": 23.43,
-        "ecart_type": 7.09
+        "ecart_type": 7.09,
+        "maximum": 46.56
     },
     "Pétrolier": {
         "moyenne": 31.3,
-        "ecart_type": 6.98
+        "ecart_type": 6.98,
+        "maximum": 52.09
     },
     "Remorqueur": {
         "moyenne": 22.83,
-        "ecart_type": 7.44
+        "ecart_type": 7.44,
+        "maximum": 41.65
     },
     "Roulier (Ro-Ro)": {
         "moyenne": 23.59,
-        "ecart_type": 7.2
+        "ecart_type": 7.2,
+        "maximum": 44.9
     },
     "Vraquier": {
         "moyenne": 30.31,
-        "ecart_type": 7.24
+        "ecart_type": 7.24,
+        "maximum": 52.47
     }
 }

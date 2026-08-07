@@ -79,8 +79,28 @@ if (uploadForm) {
 
                             fetch('http://127.0.0.1:8001/predict') 
                             .then(response => response.json())
-                            .then(message => {
-                                console.log(message);
+                            .then(data => {
+                                console.log(data);
+
+                                if (data.status === 'success') {
+        
+                                    // Sélectionne l'élément HTML et lui injecte le message retourné par Laravel
+                                    document.getElementById('resultat').innerHTML = `
+                                    <div style="color: green; padding: 10px; border: 1px solid green; margin-top: 10px;">
+                                        <p><strong>${data.message}</strong></p>
+                                        <p>${data.info}</p>
+                                    </div>
+                                    `;
+
+                                    const bouton = document.getElementById("btn-afficher-prediction");
+                                    bouton.style.display = "inline-block";
+
+                                    bouton.onclick = function() {
+                                        // On récupère l'URL préparée par Laravel dans le dataset
+                                    const targetUrl = bouton.dataset.url;
+                                    window.location.href = targetUrl;
+                                    };
+                                }
                             })
                             .catch (error => console.error('Erreur :', error))
                         

@@ -9,7 +9,8 @@ class ProjectController extends Controller
 {
     public function new_project(Request $request) {
         $newyear = $request->project;
-        return view('project.index', compact('newyear')); 
+        $changeview = $request->voir;
+        return view('project.index', compact('newyear', 'changeview')); 
     }
 
    public function store(Request $request)

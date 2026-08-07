@@ -26,6 +26,11 @@
                     <a href="/config-user">config User</a>
                 </li>
                 @endcan
+                @can('view-model-performance')
+                <li>
+                    <a href="{{ route('info-model.view') }}">Info Modele</a>
+                </li>
+                @endcan
                 <li>
                     
                     <a href="{{ route('logout') }}" style="border-radius: 12px; border-width: 35px; border:none ; background : var(--emerald-green); text-decoration: none;">Se déconnecter</a>
@@ -42,7 +47,7 @@
                     <a href="{{ route('auth.login') }}">Prédiction</a>
                 </li>
                 <li>
-                    <a href="{{ route('auth.login') }}">Historique</a>
+                    <a href="{{ route('auth.login') }}">Info Modele</a>
                 </li>      
                 <li>
                     <a style=" background: var(--bright-blue); border-radius: 12px; border-width: 25px; border:none;" href="{{ route('auth.login') }}">Se connecter</a>
